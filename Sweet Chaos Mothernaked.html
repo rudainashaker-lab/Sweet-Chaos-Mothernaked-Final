@@ -1,0 +1,2127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWEET CHAOS — Mothernaked Summer '26</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream:#FAF4ED;--black:#0A0A0A;--hot-pink:#E8295C;--coral:#F4714A;
+  --peach:#FABEA0;--gold:#C9A96E;--sage:#8BAF88;--dusty-rose:#D4879A;
+  --warm-white:#FFF8F3;--text-dark:#1A1A1A;--text-mid:#4A4A4A;
+  --border:rgba(10,10,10,0.12);
+  /* NEW SUMMER PALETTE */
+  --sky:#7EC8E3;--ocean:#3A8FB5;--sunset-pink:#F9A8C9;--mango:#FFB347;
+  --butter:#FFF1A8;--sand:#E8D5B7;--coconut:#FDFAF4;--soft-coral:#FF8C69;
+  --sky-light:#E8F6FC;--ocean-mid:#5BAFD6;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;}
+
+/* COVER */
+.cover{min-height:100vh;background:linear-gradient(160deg,#1a4a6b 0%,#0d2d42 40%,#1a1a2e 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;padding:60px 40px;}
+.cover-blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.25;}
+.blob-1{width:500px;height:500px;background:var(--sunset-pink);top:-100px;right:-100px;}
+.blob-2{width:400px;height:400px;background:var(--soft-coral);bottom:-80px;left:-80px;}
+.blob-3{width:300px;height:300px;background:var(--sky);top:50%;left:50%;transform:translate(-50%,-50%);}
+.cover-label{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:4px;color:var(--peach);text-transform:uppercase;margin-bottom:24px;opacity:0.8;animation:fadeUp 0.8s ease forwards;}
+.cover-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(80px,14vw,200px);color:var(--cream);line-height:0.9;text-align:center;letter-spacing:-2px;animation:fadeUp 0.8s 0.1s ease both;}
+.cover-title .hot{color:var(--sunset-pink);display:block;}
+.cover-sub{font-family:'Playfair Display',serif;font-size:clamp(18px,2.5vw,28px);color:var(--peach);font-style:italic;margin-top:20px;text-align:center;animation:fadeUp 0.8s 0.2s ease both;}
+.cover-meta{margin-top:60px;display:flex;gap:60px;animation:fadeUp 0.8s 0.3s ease both;}
+.cover-meta-item{text-align:center;}
+.cover-meta-item span{display:block;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:rgba(250,190,160,0.5);text-transform:uppercase;margin-bottom:4px;}
+.cover-meta-item strong{font-family:'DM Sans',sans-serif;font-size:14px;color:var(--cream);font-weight:400;}
+.cover-divider{width:60px;height:1px;background:var(--sunset-pink);margin:40px auto;animation:fadeUp 0.8s 0.35s ease both;}
+.cover-scroll{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;animation:pulse 2s infinite;}
+.cover-scroll span{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(250,190,160,0.4);text-transform:uppercase;}
+.cover-scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--peach),transparent);}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:0.5}50%{opacity:1}}
+
+/* NAV */
+.toc{background:var(--black);padding:60px 80px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.toc-title{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:4px;color:var(--peach);text-transform:uppercase;margin-bottom:32px;opacity:0.7;}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2px;}
+.toc-item{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.04);text-decoration:none;transition:all 0.2s;cursor:pointer;}
+.toc-item:hover .toc-num{color:var(--sunset-pink);}
+.toc-item:hover .toc-name{color:var(--cream);}
+.toc-num{font-family:'DM Mono',monospace;font-size:11px;color:rgba(250,190,160,0.4);min-width:28px;transition:color 0.2s;}
+.toc-name{font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(250,244,237,0.5);font-weight:400;letter-spacing:0.5px;transition:color 0.2s;}
+
+/* SECTIONS */
+.section{padding:100px 80px;border-bottom:1px solid var(--border);max-width:1200px;margin:0 auto;}
+.section-eyebrow{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:4px;color:var(--hot-pink);text-transform:uppercase;margin-bottom:12px;}
+.section-header{position:relative;margin-bottom:60px;}
+h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,56px);font-weight:700;color:var(--black);line-height:1.1;margin-bottom:20px;}
+h2 em{font-style:italic;color:var(--hot-pink);}
+h3{font-family:'DM Sans',sans-serif;font-size:20px;font-weight:500;color:var(--black);margin-bottom:12px;margin-top:40px;}
+h4{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:8px;margin-top:24px;}
+p{font-size:16px;line-height:1.8;color:var(--text-mid);max-width:720px;margin-bottom:16px;}
+p.wide{max-width:100%;}
+.lead{font-size:20px;line-height:1.7;color:var(--text-dark);font-weight:300;max-width:800px;margin-bottom:40px;}
+
+/* CARDS */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:32px 0;}
+.card{background:var(--warm-white);border:1px solid var(--border);border-radius:2px;padding:32px;position:relative;transition:transform 0.2s,box-shadow 0.2s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,0.08);}
+.card-tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:12px;display:block;}
+.card h3{font-family:'Playfair Display',serif;font-size:20px;margin-top:0;margin-bottom:12px;color:var(--black);}
+.card p{font-size:14px;line-height:1.7;margin-bottom:0;}
+
+/* TAGLINES */
+.tagline-block{background:linear-gradient(135deg,#1a4a6b,#0d2d42);padding:60px 80px;margin:40px 0;position:relative;overflow:hidden;}
+.tagline-block .blob-bg{position:absolute;width:300px;height:300px;background:var(--sunset-pink);border-radius:50%;filter:blur(120px);opacity:0.15;right:-50px;top:50%;transform:translateY(-50%);}
+.tagline{font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,42px);color:var(--cream);font-style:italic;line-height:1.3;margin-bottom:8px;}
+.tagline-meta{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:rgba(250,190,160,0.5);text-transform:uppercase;}
+
+/* PHASES */
+.phase-block{border-left:3px solid var(--hot-pink);padding:32px 40px;margin:24px 0;background:var(--warm-white);position:relative;}
+.phase-block::before{content:'';position:absolute;left:-9px;top:40px;width:12px;height:12px;background:var(--hot-pink);border-radius:50%;}
+.phase-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:4px;color:var(--hot-pink);text-transform:uppercase;margin-bottom:8px;}
+.phase-title{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:16px;color:var(--black);}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px;}
+th{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);padding:12px 16px;text-align:left;border-bottom:2px solid var(--border);}
+td{padding:14px 16px;border-bottom:1px solid var(--border);color:var(--text-mid);line-height:1.5;vertical-align:top;}
+tr:hover td{background:rgba(232,41,92,0.03);}
+
+/* LIST */
+ul.styled{list-style:none;margin:16px 0;}
+ul.styled li{font-size:15px;color:var(--text-mid);padding:10px 0;border-bottom:1px solid var(--border);padding-left:20px;position:relative;line-height:1.6;}
+ul.styled li::before{content:'→';position:absolute;left:0;color:var(--hot-pink);font-size:12px;}
+
+/* RISK BOX */
+.risk-box{background:rgba(232,41,92,0.05);border:1px solid rgba(232,41,92,0.2);border-left:4px solid var(--hot-pink);padding:24px 28px;margin:24px 0;}
+.risk-box h4{margin-top:0;}
+
+/* QUOTE */
+blockquote{font-family:'Playfair Display',serif;font-size:clamp(20px,2.5vw,32px);font-style:italic;color:var(--black);border-left:4px solid var(--hot-pink);padding:20px 40px;margin:40px 0;line-height:1.4;}
+
+/* BADGE */
+.badge{display:inline-block;background:var(--hot-pink);color:white;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:20px;margin:2px;}
+.badge.sage{background:var(--sage);}
+.badge.gold{background:var(--gold);}
+.badge.coral{background:var(--soft-coral);}
+.badge.sky{background:var(--sky);color:#1a4a6b;}
+.badge.outline{background:transparent;border:1px solid var(--hot-pink);color:var(--hot-pink);}
+
+/* DIVIDER */
+.hr{border:none;border-top:1px solid var(--border);margin:48px 0;}
+
+/* BAND */
+.band{background:var(--black);color:var(--cream);padding:80px;margin:0;width:100%;max-width:100%;}
+.band h2{color:var(--cream);}
+.band p{color:rgba(250,244,237,0.7);}
+.band h3{color:var(--cream);}
+.band h4{color:var(--peach);}
+.band td{color:rgba(250,244,237,0.7);border-bottom-color:rgba(255,255,255,0.08);}
+.band th{color:var(--peach);border-bottom-color:rgba(255,255,255,0.15);}
+.band tr:hover td{background:rgba(250,190,160,0.05);}
+.band ul.styled li{color:rgba(250,244,237,0.7);border-bottom-color:rgba(255,255,255,0.08);}
+.band .phase-block{background:rgba(255,255,255,0.05);}
+
+/* SCENARIO */
+.scenario{background:var(--warm-white);border:1px solid var(--border);padding:40px;margin:24px 0;}
+.scenario-q{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:16px;}
+.scenario-question{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;margin-bottom:20px;color:var(--black);}
+
+/* FINAL */
+.final-cover{background:linear-gradient(160deg,#1a4a6b 0%,#0d2d42 40%,#1a1a2e 100%);min-height:60vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 40px;position:relative;overflow:hidden;}
+.final-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(60px,10vw,140px);color:var(--cream);line-height:0.9;letter-spacing:-1px;}
+.final-title span{color:var(--sunset-pink);display:block;}
+
+/* SWATCHES */
+.swatch-wrap{display:flex;gap:28px;margin:32px 0;flex-wrap:wrap;align-items:flex-start;}
+.swatch-item{position:relative;padding-bottom:24px;}
+.swatch-label{text-align:center;margin-top:8px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:40px;margin:32px 0;}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--hot-pink),rgba(232,41,92,0.1));}
+.tl-item{position:relative;margin-bottom:40px;}
+.tl-item::before{content:'';position:absolute;left:-47px;top:6px;width:10px;height:10px;background:var(--hot-pink);border-radius:50%;border:2px solid var(--cream);}
+.tl-date{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--hot-pink);text-transform:uppercase;margin-bottom:4px;}
+.tl-text{font-size:14px;color:var(--text-mid);line-height:1.6;}
+
+/* KPIS */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px;margin:32px 0;}
+.kpi-box{background:var(--warm-white);padding:32px 24px;border:1px solid var(--border);text-align:center;}
+.kpi-number{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--hot-pink);line-height:1;margin-bottom:4px;}
+.kpi-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--text-mid);}
+
+/* BUDGET */
+.budget-row{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--border);}
+.budget-label{font-size:14px;color:var(--text-mid);}
+.budget-amount{font-family:'DM Mono',monospace;font-size:14px;color:var(--black);font-weight:500;}
+.budget-pct{font-family:'DM Mono',monospace;font-size:11px;color:var(--hot-pink);margin-left:16px;}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+@media(max-width:900px){.two-col{grid-template-columns:1fr;gap:32px;}}
+
+/* HIGHLIGHT STRIP */
+.highlight-strip{background:linear-gradient(135deg,var(--hot-pink),var(--soft-coral));color:white;padding:40px 48px;margin:40px 0;}
+.highlight-strip h3{color:white;font-size:22px;margin-top:0;}
+.highlight-strip p{color:rgba(255,255,255,0.85);max-width:100%;font-size:15px;}
+
+/* CONTENT IDEAS */
+.content-idea{border:1px solid var(--border);padding:28px;margin-bottom:16px;background:var(--warm-white);display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;}
+.content-idea-num{font-family:'Bebas Neue',sans-serif;font-size:40px;color:rgba(232,41,92,0.15);line-height:1;min-width:50px;}
+.content-idea-title{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-bottom:8px;color:var(--black);}
+.content-idea-details{font-size:13px;color:var(--text-mid);line-height:1.7;}
+
+/* PLATFORM TAGS */
+.platform-tag{display:inline-block;padding:3px 10px;border-radius:20px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;text-transform:uppercase;margin-right:4px;margin-bottom:8px;}
+.pt-ig{background:rgba(131,90,255,0.1);color:#835aff;}
+.pt-tt{background:rgba(0,0,0,0.08);color:var(--black);}
+.pt-email{background:rgba(201,169,110,0.15);color:#8B6914;}
+.pt-pr{background:rgba(232,41,92,0.1);color:var(--hot-pink);}
+.pt-store{background:rgba(139,175,136,0.15);color:#3d6b3a;}
+
+/* CREATOR CARDS */
+.creator-card{padding:24px;border:1px solid var(--border);background:var(--warm-white);}
+.creator-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--black);margin-bottom:4px;}
+.creator-handle{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--hot-pink);margin-bottom:12px;}
+.creator-desc{font-size:13px;color:var(--text-mid);line-height:1.6;}
+.creator-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:12px;display:block;}
+.creator-avatar-placeholder{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;font-weight:500;color:white;margin-bottom:12px;}
+
+/* VISUAL REF GRID */
+.visual-ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:32px 0;}
+.visual-ref{border-radius:4px;overflow:hidden;background:var(--warm-white);border:1px solid var(--border);}
+.visual-ref-img{width:100%;height:180px;object-fit:cover;display:block;}
+.visual-ref-cap{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--text-mid);padding:10px 12px;}
+
+/* MOCKUP FRAME */
+.mockup-frame{background:var(--warm-white);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:24px 0;}
+.mockup-bar{background:var(--black);padding:12px 20px;display:flex;align-items:center;gap:8px;}
+.mockup-dot{width:10px;height:10px;border-radius:50%;}
+.mockup-content{padding:24px;}
+.phone-frame{width:260px;background:#f0f0f0;border-radius:32px;overflow:hidden;border:8px solid #1a1a1a;margin:16px auto;}
+.phone-screen{background:white;min-height:400px;}
+
+/* SECTION BREAK */
+.section-break{height:1px;background:linear-gradient(to right,var(--hot-pink),transparent);margin:0;}
+
+/* PALETTE SUMMER */
+.palette-grid{display:flex;flex-wrap:wrap;gap:20px;margin:32px 0;}
+.palette-item{text-align:center;}
+.palette-circle{width:80px;height:80px;border-radius:50%;border:1px solid rgba(0,0,0,0.06);}
+.palette-name{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;margin-top:8px;color:var(--text-mid);}
+
+/* TYPOGRAPHY SAMPLE */
+.type-sample{margin:24px 0;padding:24px;background:var(--warm-white);border:1px solid var(--border);}
+.type-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:12px;}
+
+/* IG MOCKUP */
+.ig-post{width:320px;background:white;border:1px solid #dbdbdb;border-radius:4px;overflow:hidden;margin:12px;}
+.ig-header{display:flex;align-items:center;padding:12px;gap:10px;}
+.ig-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);}
+.ig-username{font-size:13px;font-weight:600;}
+.ig-image{width:100%;height:320px;background:var(--sky-light);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--ocean);position:relative;overflow:hidden;}
+.ig-caption{padding:12px;font-size:12px;line-height:1.5;color:#262626;}
+
+/* EMAIL MOCKUP */
+.email-mock{background:white;border:1px solid var(--border);border-radius:4px;overflow:hidden;margin:24px 0;max-width:560px;}
+.email-header{background:linear-gradient(135deg,#1a4a6b,#3A8FB5);padding:40px;text-align:center;}
+.email-body{padding:32px;}
+
+/* PR PACKAGE */
+.pr-box{background:var(--cream);border:2px solid var(--sand);border-radius:4px;padding:40px;margin:24px 0;position:relative;overflow:hidden;text-align:center;}
+.pr-ribbon{position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--hot-pink),var(--soft-coral),var(--mango));}
+
+/* STORE MOCKUP */
+.store-window{background:linear-gradient(180deg,var(--sky-light) 0%,var(--cream) 100%);border:1px solid var(--border);padding:40px;margin:24px 0;position:relative;min-height:280px;display:flex;align-items:center;justify-content:center;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .section{padding:60px 24px;}
+  .toc{padding:40px 24px;}
+  .band{padding:60px 24px;}
+  .tagline-block{padding:40px 24px;}
+  .cover-meta{flex-direction:column;gap:20px;}
+}
+@media print{.cover-scroll{display:none;}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-blob blob-1"></div>
+  <div class="cover-blob blob-2"></div>
+  <div class="cover-blob blob-3"></div>
+  <div class="cover-label">Marketing & PR Leadership Application — Mothernaked</div>
+  <div class="cover-title">SWEET<span class="hot">CHAOS</span></div>
+  <div class="cover-sub">The Drop, Summer '26 — Full Campaign Submission</div>
+  <div class="cover-divider"></div>
+  <div class="cover-meta">
+    <div class="cover-meta-item"><span>Submitted by</span><strong>Rodina Shaker</strong></div>
+    <div class="cover-meta-item"><span>Drop</span><strong>Summer '26</strong></div>
+  </div>
+  <div class="cover-scroll"><span>Scroll</span><div class="cover-scroll-line"></div></div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <div class="toc-title">Contents</div>
+  <div class="toc-grid">
+    <a class="toc-item" href="#s1"><span class="toc-num">01</span><span class="toc-name">Executive Summary</span></a>
+    <a class="toc-item" href="#s2"><span class="toc-num">02</span><span class="toc-name">Brand Understanding</span></a>
+    <a class="toc-item" href="#s3"><span class="toc-num">03</span><span class="toc-name">Campaign Concept</span></a>
+    <a class="toc-item" href="#s4"><span class="toc-num">04</span><span class="toc-name">Campaign Narrative</span></a>
+    <a class="toc-item" href="#s5"><span class="toc-num">05</span><span class="toc-name">Cultural Insight</span></a>
+    <a class="toc-item" href="#s6"><span class="toc-num">06</span><span class="toc-name">Emotional Strategy</span></a>
+    <a class="toc-item" href="#s7"><span class="toc-num">07</span><span class="toc-name">Visual World</span></a>
+    <a class="toc-item" href="#s8"><span class="toc-num">08</span><span class="toc-name">Launch Strategy</span></a>
+    <a class="toc-item" href="#s9"><span class="toc-num">09</span><span class="toc-name">Content Strategy</span></a>
+    <a class="toc-item" href="#s10"><span class="toc-num">10</span><span class="toc-name">Influencer & Creator Ecosystem</span></a>
+    <a class="toc-item" href="#s11"><span class="toc-num">11</span><span class="toc-name">PR Strategy</span></a>
+    <a class="toc-item" href="#s12"><span class="toc-num">12</span><span class="toc-name">Event & Activation</span></a>
+    <a class="toc-item" href="#s13"><span class="toc-num">13</span><span class="toc-name">Retail Experience</span></a>
+    <a class="toc-item" href="#s14"><span class="toc-num">14</span><span class="toc-name">Website Experience</span></a>
+    <a class="toc-item" href="#s15"><span class="toc-num">15</span><span class="toc-name">CRM Strategy</span></a>
+    <a class="toc-item" href="#s16"><span class="toc-num">16</span><span class="toc-name">Community Building</span></a>
+    <a class="toc-item" href="#s17"><span class="toc-num">17</span><span class="toc-name">UGC System</span></a>
+    <a class="toc-item" href="#s18"><span class="toc-num">18</span><span class="toc-name">Partnership Opportunities</span></a>
+    <a class="toc-item" href="#s19"><span class="toc-num">19</span><span class="toc-name">Budget Framework</span></a>
+    <a class="toc-item" href="#s20"><span class="toc-num">20</span><span class="toc-name">Timeline & Gantt Breakdown</span></a>
+    <a class="toc-item" href="#s21"><span class="toc-num">21</span><span class="toc-name">Measurement Framework</span></a>
+    <a class="toc-item" href="#s22"><span class="toc-num">22</span><span class="toc-name">Real-Life Scenarios</span></a>
+    <a class="toc-item" href="#s23"><span class="toc-num">23</span><span class="toc-name">Additional Ideas</span></a>
+    <a class="toc-item" href="#s24"><span class="toc-num">24</span><span class="toc-name">Why This Campaign Wins</span></a>
+  </div>
+</div>
+
+<!-- S1: EXECUTIVE SUMMARY -->
+<div class="section" id="s1">
+  <div class="section-header">
+    <div class="section-eyebrow">01 — Executive Summary</div>
+    <h2>The brief, <em>redefined.</em></h2>
+  </div>
+  <p class="lead">Sweet Chaos is not a summer beauty campaign. It is a controlled explosion of personality — designed to make Egyptian women feel like their most unapologetically alive selves during the hottest, most photographed season of the year.</p>
+  <p>This submission covers a full 360° campaign ecosystem — from the first cryptic tease to the last UGC repost — across every channel Mothernaked owns, touches, or can borrow. It is built on three foundational truths about the Egyptian woman right now: she is done pretending summer is pretty and polished; she wants beauty that keeps up with her actual life; and she will evangelize any brand that sees her chaos and calls it gorgeous.</p>
+  <p>The campaign launches 3 new Lip Treat shades, 2 new fragrances, summer accessories, and limited edition kits — but the real product is a feeling. The feeling of walking into a beach wedding at 11 PM with a melted lip treat, sun-kissed skin, and absolutely zero regrets.</p>
+  <div class="highlight-strip">
+    <h3>The core strategic bet</h3>
+    <p>Every other beauty brand in Egypt this summer will show you perfection: perfect beach hair, perfect golden skin, perfect sunset lighting. Mothernaked will show you the in-between moments — the real ones. And those are the moments people actually save, share, and buy from.</p>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi-box"><div class="kpi-number">+40%</div><div class="kpi-label">Revenue vs Prior Drop</div></div>
+    <div class="kpi-box"><div class="kpi-number">15M+</div><div class="kpi-label">Impressions Target</div></div>
+    <div class="kpi-box"><div class="kpi-number">300+</div><div class="kpi-label">UGC Pieces</div></div>
+    <div class="kpi-box"><div class="kpi-number">60</div><div class="kpi-label">Creator Touchpoints</div></div>
+    <div class="kpi-box"><div class="kpi-number">3</div><div class="kpi-label">Viral Moments Engineered</div></div>
+  </div>
+</div>
+
+<!-- S2: BRAND UNDERSTANDING -->
+<div class="band" id="s2">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">02 — Brand Understanding</div>
+    <h2>What <em>Mothernaked</em> actually is.</h2>
+    <p class="lead" style="color:rgba(250,244,237,0.85)">Before pitching a single idea, I spent time with the brand — its products, its community, its Instagram, its competitive set, and the conversations happening around it.</p>
+    <div class="two-col">
+      <div>
+        <h3>Brand DNA</h3>
+        <p>Mothernaked is a clean, skincare-infused makeup brand born in Egypt, for Egypt's climate and lifestyle. Its founding idea — that beauty should work with your skin, not despite it — is more radical than it sounds in a market saturated with products formulated for Western climates. SPF-built-in, vegan, cruelty-free, packaged with a lightness that doesn't feel clinical or earnest. Smart beauty that doesn't announce itself.</p>
+        <h4>Brand Pillars</h4>
+        <ul class="styled">
+          <li><strong>Skin-first intelligence:</strong> clean formulas, SPF, hybrid function</li>
+          <li><strong>Honest effortlessness:</strong> the "you but better" promise without filters</li>
+          <li><strong>Built for Egyptian life:</strong> formulated for Egyptian weather, routines, beauty habits, and local culture — not imported standards</li>
+          <li><strong>Cool-girl restraint:</strong> never screaming, always magnetic</li>
+          <li><strong>Community as product:</strong> the woman who buys Mothernaked identifies with other women who buy Mothernaked</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Brand Personality</h3>
+        <p>If Mothernaked were a person, she would be a 26-year-old who went to AUC, works in something creative, carries sunscreen religiously, has a group chat that sends chaotic voice notes at 2am about a North Coast plan, and looks annoyingly good the morning after a rooftop party. She is not trying to be a global brand. She is trying to be your friend who happens to make really good lip balm.</p>
+        <h4>Personality Attributes</h4>
+        <ul class="styled">
+          <li>Effortlessly cool — not aspirationally cool</li>
+          <li>Self-aware with a dry sense of humor</li>
+          <li>Genuinely skin-smart, not marketing-smart</li>
+          <li>Warm and community-forward</li>
+          <li>Slightly chaotic in the most endearing way</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="hr" style="border-color:rgba(255,255,255,0.08)">
+    <h3>Audience Segments</h3>
+    <div class="card-grid">
+      <div class="card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+        <span class="card-tag" style="color:var(--peach)">Primary</span>
+        <h3 style="color:var(--cream)">The Cool-Girl Core</h3>
+        <p>21–30 | Cairo / North Coast | AUC, GUC, or private school background. Spends summers on the North Coast. Follows the right people on Instagram. Buys products based on how they feel about the brand. She is Mothernaked's evangelist and needs to believe in the campaign before anyone else sees it.</p>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+        <span class="card-tag" style="color:var(--peach)">Secondary</span>
+        <h3 style="color:var(--cream)">The Wellness-Conscious Millennial</h3>
+        <p>28–38 | Professional, upper-middle class | Reads ingredients, cares about skin health, skeptical of marketing. Mothernaked wins her on product truth first, community second. High LTV, low impulse.</p>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+        <span class="card-tag" style="color:var(--peach)">Emerging</span>
+        <h3 style="color:var(--cream)">Gen Z Discoverer</h3>
+        <p>17–22 | TikTok-native, discovers brands through content not ads. Extremely sensitive to authenticity. Buys based on a 30-second video, and returns based on the product experience.</p>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+        <span class="card-tag" style="color:var(--peach)">Aspirational</span>
+        <h3 style="color:var(--cream)">The Gift-Giver</h3>
+        <p>Buys for sisters, mothers, friends. Rarely a heavy beauty consumer herself. The Limited Edition Kit strategy is built specifically for her. She needs beautiful packaging, a clear gift story, and social proof.</p>
+      </div>
+    </div>
+
+    <hr class="hr" style="border-color:rgba(255,255,255,0.08)">
+    <div class="two-col">
+      <div>
+        <h3>Competitive Landscape</h3>
+        <h4>Direct Competitors</h4>
+        <ul class="styled">
+          <li><strong>Fluffy:</strong> cream blushes, viral moment energy, younger skew — won on product novelty. Direct competitor for the same Gen Z beauty spend.</li>
+          <li><strong>Bræs:</strong> natural hair and skin, overlapping audience values and clean-beauty positioning. Competes for the wellness-conscious segment.</li>
+          <li><strong>Leda Beauty:</strong> natural, mother-daughter story, accessible price point. Competes on clean beauty credibility.</li>
+        </ul>
+        <h4>Indirect Competitors</h4>
+        <ul class="styled">
+          <li><strong>Rhode Skin (imported):</strong> Dominates the aspirational beauty conversation on Egyptian Instagram — competes for attention and aesthetic positioning, not shelf space.</li>
+          <li><strong>Sol de Janeiro (imported):</strong> Scent-as-identity brand that has built a massive Egyptian following — competes for the fragrance and "summer body ritual" share of wallet.</li>
+          <li><strong>Glossier (imported):</strong> Sets the benchmark for community-first beauty globally; Egyptian consumers compare local brands against this standard.</li>
+          <li><strong>Anghami / Spotify Egypt:</strong> Competes for the same 18–30 female audience's attention, time, and cultural identity. Relevant as a partnership target, not a threat.</li>
+          <li><strong>Local lifestyle brands (fashion, café culture):</strong> Compete for social media presence, creator relationships, and the same "cool girl" audience — Mothernaked and these brands should be in each other's orbit, not fighting for it.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What Makes Mothernaked Different</h3>
+        <ul class="styled">
+          <li>The only Egyptian clean beauty brand genuinely formulated for Egyptian lifestyles and climate</li>
+          <li>SPF baked into cosmetics — functionally ahead of most local competitors</li>
+          <li>Community behavior: customers genuinely talk about them, not just purchase</li>
+          <li>Brand voice that doesn't sound like a press release</li>
+          <li>Premium feeling at a local price point</li>
+        </ul>
+        <h3>Authentic vs. Inauthentic</h3>
+        <h4>Would Feel Authentic</h4>
+        <ul class="styled">
+          <li>Imperfect moments, real skin, real sweat</li>
+          <li>Humor that is self-aware, not try-hard</li>
+          <li>North Coast, rooftops, beach cars at 3am</li>
+          <li>Gifting that feels personal, not corporate</li>
+          <li>Community content that isn't art-directed to death</li>
+        </ul>
+        <h4>Would Feel Inauthentic</h4>
+        <ul class="styled">
+          <li>Overly airbrushed campaign imagery</li>
+          <li>Celebrity endorsements with no community connection</li>
+          <li>Trying to compete with global beauty giants on production value</li>
+          <li>Over-explaining the "clean beauty" angle — our audience already trusts it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S3: CAMPAIGN CONCEPT -->
+<div class="section" id="s3">
+  <div class="section-header">
+    <div class="section-eyebrow">03 — Campaign Concept</div>
+    <h2><em>Sweet Chaos</em><br>The summer that got away with everything.</h2>
+  </div>
+  <p class="lead">Sweet Chaos is not a visual aesthetic — it is an emotional permission slip. It says: this summer, you don't need to be a curated version of yourself. Your lip treat melted in your bag. Your skin is salty and sun-caught. You look incredible.</p>
+  <blockquote>"The best summer moments are never the posed ones."</blockquote>
+  <h3>The Concept in One Line</h3>
+  <p><strong>Mothernaked Summer '26 is about the beauty of the between — between day and night, between put-together and melting, between beach and dinner, between "I look terrible" and everyone's camera turning toward you.</strong></p>
+  <hr class="hr">
+  <h3>The 5 Slogans / Taglines</h3>
+  <div class="tagline-block"><div class="blob-bg"></div>
+    <div class="tagline">"You melted. You still won."</div>
+    <div class="tagline-meta">Primary — Lip Treat Hero</div>
+  </div>
+  <div class="tagline-block" style="background:var(--warm-white)">
+    <div class="tagline" style="color:var(--black)">"Chaos smells this good."</div>
+    <div class="tagline-meta" style="color:var(--text-mid)">Fragrance Campaign</div>
+  </div>
+  <div class="tagline-block"><div class="blob-bg"></div>
+    <div class="tagline">"Made for the heat. Made for this."</div>
+    <div class="tagline-meta">Brand-Wide Summer Line</div>
+  </div>
+  <div class="tagline-block" style="background:var(--warm-white)">
+    <div class="tagline" style="color:var(--black)">"The kit that survived your summer."</div>
+    <div class="tagline-meta" style="color:var(--text-mid)">Limited Edition Kit</div>
+  </div>
+  <div class="tagline-block"><div class="blob-bg"></div>
+    <div class="tagline">"Sweet. Chaotic. Completely Mothernaked."</div>
+    <div class="tagline-meta">Campaign Sign-Off</div>
+  </div>
+  <hr class="hr">
+
+  <h3>Product Naming Direction</h3>
+  <p>The new naming system is playful, premium, and beauty-focused. Names feel desirable and ownable — like they belong in a beauty edit, not a slang dictionary.</p>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-tag">Lip Treat Shade 01</span>
+      <h3>First Light</h3>
+      <p>A sheer peach-pink that reads like the sky just after sunrise — the color you reach for before anything else. Fresh, warm, effortlessly pretty.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Lip Treat Shade 02</span>
+      <h3>Midnight Bloom</h3>
+      <p>Deep berry-rose with a glossy dimension. Named for the moment the night turns beautiful. The shade that works hardest after dark.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Lip Treat Shade 03</span>
+      <h3>Sun Milk</h3>
+      <p>A warm coral-nude that mimics sun-kissed skin at its most luminous. Daytime, sheer, season-defining. The shade for women who live outside.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Fragrance 01</span>
+      <h3>Sea Fog</h3>
+      <p>Misty, aquatic, just-after-sunrise on the water. The North Coast morning ritual in a bottle — cool salt air, soft white florals, a trail of something clean.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Fragrance 02</span>
+      <h3>Desert After Dark</h3>
+      <p>Warm amber and jasmine carried on a night breeze. The feeling of being somewhere beautiful and slightly far from home. Rich, memorable, entirely Egyptian in soul.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S4: CAMPAIGN NARRATIVE -->
+<div class="section" id="s4">
+  <div class="section-header">
+    <div class="section-eyebrow">04 — Campaign Narrative</div>
+    <h2>The story we're <em>actually</em> telling.</h2>
+  </div>
+  <p class="lead">The Egyptian summer is not the Instagram summer. It is 45°C at noon and everyone is somehow still out. It is a five-hour drive for a four-day weekend. It is your lip gloss meeting your coffee and creating something beautiful. Mothernaked's Summer '26 drop lives in the gap between what people post and what actually happens.</p>
+  <h3>Three Narrative Chapters</h3>
+  <div class="phase-block">
+    <div class="phase-label">Chapter One — Weeks 1–2</div>
+    <div class="phase-title">The Unraveling</div>
+    <p>We open on chaos — not dramatic chaos, but the mundane chaos that defines Egyptian summer. A bag spilled. A mirror check at a petrol station. Sunscreen everywhere. The Lip Treat melting and somehow still being perfect when it re-solidifies. We show the world before the fix, not after it. The message: you don't need to be put together to look incredible.</p>
+  </div>
+  <div class="phase-block">
+    <div class="phase-label">Chapter Two — Weeks 3–4</div>
+    <div class="phase-title">The Sweet Part</div>
+    <p>Now the new shades and fragrances arrive as sensory punctuation. Each one maps to a specific Egyptian summer moment. First Light at a beach wedding. Midnight Bloom on a villa roof. Sea Fog for the person who woke up to see the water. The products become memory triggers, not just products.</p>
+  </div>
+  <div class="phase-block">
+    <div class="phase-label">Chapter Three — Weeks 5–8</div>
+    <div class="phase-title">The Chaos Owns Itself</div>
+    <p>Community UGC takes over the narrative. Real women, real summer, real Sweet Chaos. The brand steps back and lets the community carry the story forward. This phase sustains into September when people return and begin their "summer wrap-up" content cycle — generating a second organic wave.</p>
+  </div>
+</div>
+
+<!-- S5: CULTURAL INSIGHT -->
+<div class="section" id="s5">
+  <div class="section-header">
+    <div class="section-eyebrow">05 — Cultural Insight</div>
+    <h2>Why Egypt, why <em>now.</em></h2>
+  </div>
+  <p class="lead">The campaign does not succeed without deep cultural honesty. Here are the specific Egyptian truths that make Sweet Chaos land.</p>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-tag">Insight 01</span>
+      <h3>The North Coast Is the Season</h3>
+      <p>The North Coast — with its compounds, Marina, Hacienda, and private beaches — is the most photographed, most socially active environment for our target audience all summer. Every brand, every creator, every post of relevance happens here. Instead of another branded villa, we infiltrate the moments inside the villa — the 3am playlist, the morning after, the car trip there.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Insight 02</span>
+      <h3>The Local Brand Pride Wave</h3>
+      <p>Since late 2023, Egyptian consumers have dramatically shifted toward local brand loyalty — driven by economic pressures making imports expensive, but sustained by genuine quality from brands like Mothernaked. "Made here, for you" is a competitive advantage with real cultural weight right now.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Insight 03</span>
+      <h3>Egyptian Summer Is a Group Experience</h3>
+      <p>Egyptians don't summer alone. The group chat, the chalets, the car convoys — beauty products that travel well, survive the group, and photograph well in natural and nighttime settings win the summer. The Kit format is perfect for this.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Insight 04</span>
+      <h3>Voice Notes Over Captions</h3>
+      <p>Egyptian digital culture is audio-first in private, visual in public. The campaign should create content that sounds as good as it looks — the way friends talk about beauty products in a group chat. This is the texture that makes content feel real vs. produced.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Insight 05</span>
+      <h3>Scent Is Memory in Egypt</h3>
+      <p>Egyptian culture has an extremely strong relationship with scent — from oud in homes to mobakhar traditions to the specific smell of summer. Sea Fog and Desert After Dark are not just products; they are attempts to bottle actual Egyptian cultural memory.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Insight 06</span>
+      <h3>The "Soft Launch" Culture</h3>
+      <p>Egyptians, especially Gen Z, love revealing things slowly. Soft launching relationships, plans, locations. We mirror this in our teaser strategy — cryptic, partial, never over-explaining. The audience should feel like they're in on a secret, not being marketed to.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S6: EMOTIONAL STRATEGY -->
+<div class="section" id="s6">
+  <div class="section-header">
+    <div class="section-eyebrow">06 — Emotional Strategy</div>
+    <h2>What we want people to <em>feel.</em></h2>
+  </div>
+  <p class="lead">Marketing that works changes how people feel about themselves, not just about a brand. Sweet Chaos is engineered to make our audience feel three specific things — in sequence.</p>
+  <div class="two-col">
+    <div>
+      <h3>Feeling One: Seen</h3>
+      <p>The campaign opens by showing the real Egyptian summer experience — not the glossy version. The woman who sees herself in the teaser content will feel understood before she feels sold to. This is the hardest feeling to manufacture and the most valuable to create.</p>
+      <h3>Feeling Two: Desired</h3>
+      <p>Once she feels seen, the products arrive as the thing that makes her version of summer even better — not a corrective, but an enhancement. She doesn't need Mothernaked to be beautiful. Mothernaked just makes the chaos taste sweet.</p>
+      <h3>Feeling Three: Belonging</h3>
+      <p>The UGC and community phase transforms individual purchase into group identity. Using Mothernaked this summer means you are part of a specific kind of woman — one who chose a local brand that actually works.</p>
+    </div>
+    <div>
+      <h3>Why People Will Share This</h3>
+      <ul class="styled">
+        <li>The shade names are evocative and beautiful — people will tag friends saying "this is you"</li>
+        <li>The "you melted, you still won" line gives women permission to relate and share</li>
+        <li>The fragrance names — Sea Fog, Desert After Dark — are so specific they become conversation starters</li>
+        <li>The limited kit creates FOMO through scarcity</li>
+        <li>The UGC system makes community feel celebrated</li>
+      </ul>
+      <h3>Why People Will Buy</h3>
+      <ul class="styled">
+        <li>The product truth is real — SPF, clean formula, actually works in heat</li>
+        <li>Limited quantities on kit create urgency</li>
+        <li>Emotional connection makes repeat purchase feel like loyalty</li>
+        <li>Gift kit positioned for birthdays, group buys</li>
+        <li>Local pride — choosing Mothernaked is a statement</li>
+      </ul>
+      <h3>Why It Feels Uniquely Mothernaked</h3>
+      <ul class="styled">
+        <li>Only Mothernaked can do a scent called "Desert After Dark" and have it feel aspirational</li>
+        <li>The campaign is too honest for a global brand to dare</li>
+        <li>The community it speaks to is specifically theirs</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- S7: VISUAL WORLD -->
+<div class="section" id="s7">
+  <div class="section-header">
+    <div class="section-eyebrow">07 — Visual World</div>
+    <h2>What it looks like when chaos is <em>beautiful.</em></h2>
+  </div>
+  <p class="lead">The visual language of Sweet Chaos is warm, summery, feminine, and alive. It is grain-film, fast-capture, golden-hour-before-it-becomes-golden-hour. It looks like a photo someone took on their phone because they couldn't wait to get the real camera out.</p>
+
+  <h3>Campaign Color Palette</h3>
+  <p>The campaign palette moves away from black entirely — toward a summery, sun-drenched world of ocean blues, warm peaches, and coastal creams.</p>
+
+  <!-- PALETTE BOARD -->
+  <div style="margin:32px 0;border:1px solid var(--border);border-radius:4px;overflow:hidden;">
+    <!-- top row: large swatches -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);height:140px;">
+      <div style="background:#7EC8E3;display:flex;align-items:flex-end;padding:12px;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;color:#1a4a6b;">Sky Blue · #7EC8E3</div>
+      </div>
+      <div style="background:#3A8FB5;display:flex;align-items:flex-end;padding:12px;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;color:white;">Ocean · #3A8FB5</div>
+      </div>
+      <div style="background:#E8295C;display:flex;align-items:flex-end;padding:12px;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;color:white;">Hot Pink · #E8295C</div>
+      </div>
+      <div style="background:#F9A8C9;display:flex;align-items:flex-end;padding:12px;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;color:#7a2040;">Sunset Pink · #F9A8C9</div>
+      </div>
+    </div>
+    <!-- bottom row: accent swatches -->
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);height:80px;">
+      <div style="background:#FF8C69;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:white;">Coral</div></div>
+      <div style="background:#FFB347;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:#7a4f00;">Mango</div></div>
+      <div style="background:#FABEA0;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:#6b3a20;">Peach</div></div>
+      <div style="background:#FFF1A8;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:#7a6800;">Butter</div></div>
+      <div style="background:#E8D5B7;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:#6b5030;">Sand</div></div>
+      <div style="background:#5BAFD6;display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:white;">Horizon</div></div>
+      <div style="background:#FAF4ED;border-left:1px solid rgba(0,0,0,0.06);display:flex;align-items:flex-end;padding:8px;"><div style="font-family:'DM Mono',monospace;font-size:7px;color:#888;">Cream</div></div>
+    </div>
+  </div>
+
+  <!-- MOODBOARD GRID -->
+  <h3>Campaign Moodboard</h3>
+  <p>Visual world references — the feeling, not the filter.</p>
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 160px;gap:6px;margin:24px 0;">
+    <!-- hero large tile -->
+    <div style="grid-row:1/3;background:linear-gradient(160deg,#7EC8E3 0%,#3A8FB5 40%,#1a4a6b 100%);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:20px;">
+      <div style="position:absolute;inset:0;background:rgba(0,0,0,0.08);"></div>
+      <!-- abstract sun/water shapes -->
+      <div style="position:absolute;top:30px;right:30px;width:80px;height:80px;border-radius:50%;background:rgba(255,179,71,0.4);"></div>
+      <div style="position:absolute;top:60px;right:10px;width:120px;height:3px;background:rgba(255,255,255,0.2);border-radius:2px;"></div>
+      <div style="position:absolute;top:68px;right:20px;width:90px;height:3px;background:rgba(255,255,255,0.15);border-radius:2px;"></div>
+      <div style="position:absolute;top:76px;right:30px;width:70px;height:3px;background:rgba(255,255,255,0.1);border-radius:2px;"></div>
+      <div style="position:relative;z-index:1;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:3px;color:rgba(255,255,255,0.6);text-transform:uppercase;">Campaign hero</div>
+        <div style="font-family:'Playfair Display',serif;font-size:18px;font-style:italic;color:white;margin-top:4px;">Sea, dawn, stillness</div>
+      </div>
+    </div>
+    <!-- tile 2 -->
+    <div style="background:linear-gradient(135deg,#FFB347,#FF8C69);border-radius:4px;display:flex;align-items:flex-end;padding:14px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:16px;left:16px;width:40px;height:56px;background:rgba(255,255,255,0.25);border-radius:6px;"></div>
+      <div style="position:relative;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(255,255,255,0.85);text-transform:uppercase;">Product texture</div>
+    </div>
+    <!-- tile 3 -->
+    <div style="background:linear-gradient(160deg,#FFF1A8,#FABEA0);border-radius:4px;display:flex;align-items:flex-end;padding:14px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:20px;right:16px;width:50px;height:50px;border-radius:50%;background:rgba(232,41,92,0.2);"></div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(122,80,32,0.8);text-transform:uppercase;">Golden hour</div>
+    </div>
+    <!-- tile 4 -->
+    <div style="background:linear-gradient(160deg,#F9A8C9,#E8295C);border-radius:4px;display:flex;align-items:flex-end;padding:14px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 8px,rgba(255,255,255,0.04) 8px,rgba(255,255,255,0.04) 9px);"></div>
+      <div style="position:relative;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(255,255,255,0.9);text-transform:uppercase;">Night energy</div>
+    </div>
+    <!-- tile 5 -->
+    <div style="background:linear-gradient(160deg,#E8D5B7,#FAF4ED);border-radius:4px;display:flex;align-items:flex-end;padding:14px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px;">
+        <div style="width:20px;height:28px;background:rgba(232,41,92,0.25);border-radius:3px;"></div>
+        <div style="width:20px;height:28px;background:rgba(58,143,181,0.25);border-radius:3px;"></div>
+        <div style="width:20px;height:28px;background:rgba(255,179,71,0.25);border-radius:3px;"></div>
+      </div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(100,70,40,0.7);text-transform:uppercase;">Flat lay / still life</div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--text-mid);">Visual world references: Charlotte Abramow's intimate warmth · Early Glossier real-skin honesty · Rhode Skin's texture-first product photography · Renell Medrano's handheld energy · Nermine Hammam's Egyptian color sensibility.</p>
+
+  <hr class="hr">
+
+  <!-- VISUAL DIRECTION REFERENCES -->
+  <h3>Photography Direction — Visual References</h3>
+
+  <!-- PHOTOGRAPHY MOODBOARD -->
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:200px 200px;gap:6px;margin:24px 0;">
+    <!-- Product macro -->
+    <div style="background:linear-gradient(135deg,#E8F6FC,#FABEA0);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;">
+      <div style="width:44px;height:62px;background:white;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.13);position:relative;">
+        <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:28px;height:6px;background:linear-gradient(90deg,#FABEA0,#FF8C69);border-radius:3px;"></div>
+      </div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(100,60,30,0.7);text-transform:uppercase;">Product on linen</div>
+      <div style="position:absolute;top:8px;left:8px;font-family:'DM Mono',monospace;font-size:7px;color:rgba(100,60,30,0.4);letter-spacing:1px;">① PRODUCT</div>
+    </div>
+    <!-- Fragrance light -->
+    <div style="background:linear-gradient(160deg,#FFB347 0%,#FF8C69 60%,#E8295C 100%);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+      <div style="width:36px;height:60px;background:rgba(255,255,255,0.22);border-radius:6px;border:1px solid rgba(255,255,255,0.35);position:relative;">
+        <div style="position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:10px;height:14px;background:rgba(255,255,255,0.4);border-radius:2px;"></div>
+      </div>
+      <div style="position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(255,255,255,0.8);text-transform:uppercase;">Fragrance in light</div>
+      <div style="position:absolute;top:8px;left:8px;font-family:'DM Mono',monospace;font-size:7px;color:rgba(255,255,255,0.5);letter-spacing:1px;">② PRODUCT</div>
+    </div>
+    <!-- Sea morning -->
+    <div style="background:linear-gradient(180deg,#7EC8E3 0%,#5BAFD6 40%,#3A8FB5 100%);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px;">
+      <div style="position:absolute;bottom:0;left:0;right:0;height:40%;background:rgba(255,255,255,0.08);"></div>
+      <div style="position:absolute;top:24px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:rgba(255,241,168,0.35);"></div>
+      <div style="position:relative;">
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:2px;color:rgba(255,255,255,0.6);text-transform:uppercase;">③ CAMPAIGN</div>
+        <div style="font-family:'Playfair Display',serif;font-size:13px;font-style:italic;color:white;">Sea, 6am, no makeup</div>
+      </div>
+    </div>
+    <!-- Rooftop night -->
+    <div style="background:linear-gradient(160deg,#1a1a2e,#2d1b4e);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px;">
+      <div style="position:absolute;top:16px;right:20px;width:4px;height:4px;border-radius:50%;background:#FFB347;"></div>
+      <div style="position:absolute;top:28px;right:40px;width:3px;height:3px;border-radius:50%;background:#F9A8C9;"></div>
+      <div style="position:absolute;top:20px;left:30px;width:3px;height:3px;border-radius:50%;background:#7EC8E3;"></div>
+      <div style="position:absolute;bottom:30%;left:0;right:0;height:1px;background:rgba(255,179,71,0.2);"></div>
+      <div style="position:relative;">
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:2px;color:rgba(250,190,160,0.5);text-transform:uppercase;">④ CAMPAIGN</div>
+        <div style="font-family:'Playfair Display',serif;font-size:13px;font-style:italic;color:var(--peach);">Rooftop, midnight bloom</div>
+      </div>
+    </div>
+    <!-- GRWM golden -->
+    <div style="background:linear-gradient(180deg,#FFF1A8,#FFB347);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;">
+      <div style="width:48px;height:48px;border-radius:50%;background:rgba(232,41,92,0.2);border:2px solid rgba(232,41,92,0.3);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'DM Mono',monospace;font-size:8px;color:rgba(122,50,0,0.7);">GRWM</div>
+      </div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(122,80,0,0.7);text-transform:uppercase;">⑤ CREATOR</div>
+    </div>
+    <!-- Bag spill -->
+    <div style="background:linear-gradient(135deg,#E8D5B7,#FAF4ED);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:12px;">
+      <div style="display:flex;flex-wrap:wrap;gap:4px;width:80px;justify-content:center;">
+        <div style="width:16px;height:22px;background:linear-gradient(180deg,#FABEA0,#FF8C69);border-radius:2px;"></div>
+        <div style="width:22px;height:22px;background:linear-gradient(135deg,#7EC8E3,#3A8FB5);border-radius:50%;"></div>
+        <div style="width:14px;height:20px;background:linear-gradient(180deg,#F9A8C9,#E8295C);border-radius:2px;"></div>
+        <div style="width:20px;height:14px;background:rgba(0,0,0,0.08);border-radius:2px;"></div>
+        <div style="width:12px;height:12px;background:#FFB347;border-radius:50%;"></div>
+      </div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(100,70,40,0.6);text-transform:uppercase;">⑥ UGC / bag spill</div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--text-mid);"><strong>Shot direction:</strong> 35mm film or film-treated digital. Grain visible. Natural side-lighting only — no ring lights, no studio setups. Skin shows texture: slight shine, real light. Products appear in context, never on pedestals. Locations: North Coast villas, open water, moving cars, beach restaurants at night. Reference photographers: Charlotte Abramow · Renell Medrano · Theo Wenner.</p>
+
+  <hr class="hr">
+  <h3>Typography Direction — Visual References</h3>
+
+  <div class="type-sample">
+    <div class="type-label">Headline Typography — Bebas Neue</div>
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--black);line-height:0.9;letter-spacing:-1px;">SWEET CHAOS</div>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-mid);">Used for: campaign titles, cover headlines, large impact statements. All-caps, tight tracking, commanding presence.</p>
+  </div>
+
+  <div class="type-sample">
+    <div class="type-label">Editorial Typography — Playfair Display Italic</div>
+    <div style="font-family:'Playfair Display',serif;font-size:38px;font-style:italic;color:var(--black);line-height:1.2;">"You melted. You still won."</div>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-mid);">Used for: taglines, campaign slogans, pull quotes, emotional moments. Italic Playfair carries the campaign's warmth and femininity.</p>
+  </div>
+
+  <div class="type-sample">
+    <div class="type-label">Body / Supporting — DM Sans Light</div>
+    <div style="font-family:'DM Sans',sans-serif;font-size:18px;font-weight:300;color:var(--text-mid);line-height:1.7;max-width:560px;">Mothernaked Summer '26 is built for the Egyptian summer as it actually is — hot, social, beautiful in its chaos.</div>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-mid);">Used for: body copy, email text, captions, campaign descriptions. Clean and readable.</p>
+  </div>
+
+  <div class="type-sample">
+    <div class="type-label">Label / Mono — DM Mono</div>
+    <div style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--hot-pink);">SWEET CHAOS — MOTHERNAKED SUMMER '26</div>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-mid);">Used for: labels, eyebrows, product tags, timestamps, metadata. Creates a precise, editorial counterpoint to the serif softness.</p>
+  </div>
+
+  <div class="type-sample">
+    <div class="type-label">Social Media Lockup — Campaign Example</div>
+    <div style="background:linear-gradient(135deg,#7EC8E3,#3A8FB5);padding:32px;border-radius:4px;text-align:center;">
+      <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:4px;color:rgba(255,255,255,0.7);text-transform:uppercase;margin-bottom:8px;">Mothernaked Summer '26</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:48px;color:white;line-height:0.9;">SEA FOG</div>
+      <div style="font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:rgba(255,255,255,0.85);margin-top:8px;">Now available.</div>
+    </div>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-mid);">Social lockup: Bebas Neue for product name over campaign color. Mono label above. Italic serif for supporting line. Always campaign palette background — never plain white.</p>
+  </div>
+</div>
+
+<!-- S8: LAUNCH STRATEGY -->
+<div class="band" id="s8">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">08 — Launch Strategy</div>
+    <h2>Making it <em>impossible to ignore.</em></h2>
+    <p class="lead" style="color:rgba(250,244,237,0.85)">The launch is structured in four phases across eight weeks. Each phase has a distinct emotional register, content strategy, and channel priority.</p>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 01 — Weeks 1–2 | The Tease</div>
+      <div class="phase-title">Something is breaking.</div>
+      <p style="color:rgba(250,244,237,0.7)">No products shown. No announcement. Mothernaked's Instagram goes cryptic. A single post: close-up of something melting — ambiguous enough to be a lip treat or ice cream or just summer. Caption: "chaos incoming." Stories with color blocks in the campaign palette. Email to subscribers: "Something is coming. We can't say what yet. You'll know." SMS to loyalty list: three words. "Sweet. Chaos. Soon." The website homepage transitions to a locked collection page — a full-screen campaign image with a "something is dropping" message and a waitlist CTA. Entering your email unlocks early access on launch day. PR packages go out to top-tier creators under NDA — they can post about receiving something but not about what's inside.</p>
+    </div>
+
+    <!-- IG MOCKUP — TEASE PHASE -->
+    <h3 style="color:var(--cream);margin-top:40px;">Instagram Feed Mockups</h3>
+    <!-- 9-square feed grid -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-width:480px;margin:20px 0 8px;">
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#E8F6FC,#FABEA0);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;">
+        <div style="width:30px;height:44px;background:white;border-radius:4px;box-shadow:0 4px 8px rgba(0,0,0,0.1);"></div>
+        <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(100,60,20,0.6);">product</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(160deg,#1a4a6b,#3A8FB5);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;color:white;text-align:center;line-height:1;">SWEET<br><span style="color:#F9A8C9;">CHAOS</span></div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(180deg,#FFB347,#FF8C69);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'Playfair Display',serif;font-size:11px;font-style:italic;color:white;text-align:center;padding:8px;">"chaos<br>incoming"</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#F9A8C9,#E8295C);display:flex;align-items:center;justify-content:center;">
+        <div style="width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,0.3);border:2px solid rgba(255,255,255,0.6);"></div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#E8D5B7,#FAF4ED);display:flex;align-items:flex-end;padding:8px;justify-content:center;">
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(100,70,40,0.6);text-transform:uppercase;">bag spill</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(160deg,#7EC8E3,#5BAFD6);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'Playfair Display',serif;font-size:11px;font-style:italic;color:white;text-align:center;padding:8px;">"Sea<br>Fog"</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(160deg,#1a1a2e,#2d1b4e);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'Playfair Display',serif;font-size:10px;font-style:italic;color:var(--peach);text-align:center;padding:8px;">"Desert<br>After Dark"</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#FFF1A8,#FFB347);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(122,80,0,0.7);text-transform:uppercase;text-align:center;">first light<br>shade</div>
+      </div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#E8295C,#FF8C69);display:flex;align-items:center;justify-content:center;">
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(255,255,255,0.8);text-transform:uppercase;text-align:center;">UGC<br>repost</div>
+      </div>
+    </div>
+    <p style="font-size:11px;color:rgba(250,190,160,0.4);font-family:'DM Mono',monospace;letter-spacing:1px;margin-bottom:32px;">↑ Campaign feed grid — Tease → Launch → Sustain phases</p>
+
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 32px;">
+      <div class="ig-post">
+        <div class="ig-header">
+          <div class="ig-avatar"></div>
+          <div><div class="ig-username">mothernakedskin</div></div>
+        </div>
+        <div class="ig-image" style="background:linear-gradient(135deg,var(--sky-light),#FABEA0);font-family:'Bebas Neue',sans-serif;font-size:28px;color:#1a4a6b;">
+          <div style="text-align:center;">
+            <div style="opacity:0.3;font-size:60px;">●</div>
+            <div style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:3px;margin-top:8px;">chaos incoming</div>
+          </div>
+        </div>
+        <div class="ig-caption">chaos incoming.<br><span style="color:#8e8e8e;">@mothernakedskin</span></div>
+      </div>
+      <div class="ig-post">
+        <div class="ig-header">
+          <div class="ig-avatar"></div>
+          <div><div class="ig-username">mothernakedskin</div></div>
+        </div>
+        <div class="ig-image" style="background:linear-gradient(160deg,#3A8FB5,#7EC8E3,#F9A8C9);">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:48px;color:white;text-align:center;line-height:1;">SWEET<br>CHAOS</div>
+        </div>
+        <div class="ig-caption">something this summer.<br>🔗 get early access → link in bio<br><span style="color:#8e8e8e;">@mothernakedskin</span></div>
+      </div>
+    </div>
+
+    <!-- EMAIL MOCKUP — TEASE -->
+    <div class="email-mock">
+      <div class="email-header">
+        <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:rgba(255,255,255,0.6);text-transform:uppercase;margin-bottom:12px;">Mothernaked</div>
+        <div style="font-family:'Playfair Display',serif;font-size:28px;font-style:italic;color:white;">"Something is coming. We can't say what yet."</div>
+      </div>
+      <div class="email-body">
+        <p style="font-size:14px;line-height:1.8;color:#333;max-width:100%;">You'll know it when you see it. All we can say is: this summer is going to be different.<br><br>Get early access →</p>
+        <div style="background:var(--hot-pink);color:white;display:inline-block;padding:12px 28px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:12px;">Join the waitlist</div>
+      </div>
+    </div>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 02 — Weeks 3–4 | The Hype Build</div>
+      <div class="phase-title">The names drop first.</div>
+      <p style="color:rgba(250,244,237,0.7)">We reveal product names before products. A reel that says "First Light. Midnight Bloom. Sun Milk." over abstract color fields. No product visual. The names alone will cause the comment section to explode. TikTok creator challenge: "Which shade are you?" — creators share their result, tag Mothernaked. Macro influencers tease their PR packages. The Fragrance names — "Sea Fog" and "Desert After Dark" — release mid-phase with a 20-second audio clip: actual recordings of the North Coast at dawn and a car on a desert highway. No copy. Just the sound. Just the name.</p>
+    </div>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 03 — Launch Day | The Drop</div>
+      <div class="phase-title">Everything, all at once, everywhere.</div>
+      <p style="color:rgba(250,244,237,0.7)">90-second hero film drops at 8am across all platforms simultaneously. Website goes live with full collection. Email and SMS go out at 7:45am. Stores open with full Sweet Chaos VM. Macro influencers post coordinated content within a 2-hour window. Limited edition kits go live as a "first 500 only" offering. PR story angle: "The Egyptian beauty brand that made summer feel like yours again." Pitched to Scene Now, Cosmopolitan ME, and key lifestyle platforms.</p>
+    </div>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 04 — Weeks 5–8 | The Sustain</div>
+      <div class="phase-title">The community takes over.</div>
+      <p style="color:rgba(250,244,237,0.7)">Brand steps back from produced content. UGC becomes primary feed content. Weekly "Sweet Chaos Moments" reposts. Creator partnerships continue producing organic content. A mid-campaign "shade review" content series: non-influencer real customers reviewing in their own voice on TikTok. Email series: "Summer Journal" — weekly atmospheric emails using the fragrance names as mood metaphors. By Week 8, the campaign has enough organic life to run itself while we prepare for the next drop.</p>
+    </div>
+
+    <hr class="hr" style="border-color:rgba(255,255,255,0.08)">
+    <h3>Channel-by-Channel Strategy</h3>
+    <table>
+      <thead><tr><th>Channel</th><th>Role</th><th>Tone</th><th>Key Actions</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Instagram Feed</strong></td><td>Brand identity anchor</td><td>Beautiful, intentional, slightly cryptic</td><td>Hero film, product reveals, campaign imagery, UGC reposts</td></tr>
+        <tr><td><strong>Instagram Stories</strong></td><td>Real-time, conversion driver</td><td>Casual, fast, interactive</td><td>Polls, countdowns, swipe-up to shop, DM engagement</td></tr>
+        <tr><td><strong>TikTok</strong></td><td>Discovery and Gen Z acquisition</td><td>Raw, funny, relatable</td><td>Shade challenge, creator collabs, product ASMR, duets</td></tr>
+        <tr><td><strong>Website</strong></td><td>Conversion and world-building</td><td>Immersive, editorial</td><td>Waitlist → landing page takeover, bundles, limited kit countdown</td></tr>
+        <tr><td><strong>Email</strong></td><td>Loyalty nurture and early access</td><td>Intimate, personal, editorial</td><td>Pre-launch tease, exclusive drops, Summer Journal series</td></tr>
+        <tr><td><strong>SMS</strong></td><td>Urgency and scarcity signals</td><td>Ultra-brief, direct</td><td>Launch day alert, "almost sold out," restock notifications</td></tr>
+        <tr><td><strong>Stores</strong></td><td>Physical campaign world</td><td>Sensory, immersive, shoppable</td><td>VM installation, scent stations, sampling</td></tr>
+        <tr><td><strong>PR</strong></td><td>Credibility and cultural conversation</td><td>Editorial, story-forward</td><td>Press packages, media pitches, influencer seeding</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- S9: CONTENT STRATEGY -->
+<div class="section" id="s9">
+  <div class="section-header">
+    <div class="section-eyebrow">09 — Content Strategy</div>
+    <h2>At least 15 content ideas that would <em>actually work.</em></h2>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">01</div>
+    <div>
+      <div class="content-idea-title">The Melted Lip Treat Study</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> "We left our Lip Treat in a car at 42°C to prove something." Close-up slow-motion of the product melting and re-solidifying. Text overlay: "It still works. You still win." <strong>Why it works:</strong> Answers the concern every potential buyer has, in the most compelling visual way possible. High save rate.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">02</div>
+    <div>
+      <div class="content-idea-title">"Which Shade Are You?" Filter + Challenge</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> Custom AR filter assigns you a shade based on your vibe. Results: First Light (the romantic one), Midnight Bloom (the night owl), Sun Milk (effortlessly gorgeous). <strong>Why it works:</strong> Personality quiz energy — impossible to resist. Creates massive organic reach with zero production cost.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">03</div>
+    <div>
+      <div class="content-idea-title">The "Desert After Dark" Ambient Audio Drop</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> 20-second video. No product. Just: darkness, a car window, desert highway, faint radio, warm night. Text appears letter by letter: "D-E-S-E-R-T A-F-T-E-R D-A-R-K." No price, no link, no call to action. <strong>Why it works:</strong> Creates massive intrigue. The sensory reference is so Egyptian that every person immediately connects emotionally.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">04</div>
+    <div>
+      <div class="content-idea-title">Bag Spill Series: Real Summer Bags</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> "We asked women to dump their summer beach bags." Overhead shot, everything laid out. The chaos. Then: "One thing is non-negotiable." And always — the Mothernaked product. <strong>Why it works:</strong> The anti-flat-lay. Natural UGC generator. Subtly positions the product as the one constant in the chaos.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">05</div>
+    <div>
+      <div class="content-idea-title">The Hero Film: "A Summer That Got Away With Everything"</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> 90-second film. No narrator. Egyptian summer — the real one. Women in cars at 4am, lip treat application at a petrol station mirror, a group dancing on a rooftop. Products present but never hero. Emotion is the hero. Shot on 16mm or 35mm film. <strong>Why it works:</strong> This is the content that gets saved, reshared, sent to friends saying "this is literally us." Makes people feel something.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">06</div>
+    <div>
+      <div class="content-idea-title">The Scent Memory Series</div>
+      <div><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> Weekly story series. "What does your summer smell like?" Feature community answers as text-over-image. "If your summer smells like Sea Fog, this is you." <strong>Why it works:</strong> Transforms a product into a shared cultural conversation. Builds anticipation and personal connection before people even smell the fragrance.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">07</div>
+    <div>
+      <div class="content-idea-title">TikTok: "Apply and Go" Speed Run</div>
+      <div><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> "Full Mothernaked routine, timed. 45 seconds or I leave." Fast-cut, genuinely rushed, applying products in a beach bathroom mirror with a timer on screen. <strong>Why it works:</strong> Performative urgency is TikTok-native. Very duet-able — other creators will make their own versions.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">08</div>
+    <div>
+      <div class="content-idea-title">The Night-Before vs. Morning-After Glow</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> The woman who slept three hours and is somehow glowing at 6am on a beach. No heavy makeup. Just: the Lip Treat, tinted moisturizer, a spritz of Sea Fog. Caption: "We don't know what she did. We know what she wore." <strong>Why it works:</strong> Aspirational without being unattainable. The fantasy of looking good after a night out is the Egyptian summer dream.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">09</div>
+    <div>
+      <div class="content-idea-title">"Midnight Bloom Energy" Meme Template</div>
+      <div><span class="platform-tag pt-tt">TikTok</span><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> A relatable image macro: "Midnight Bloom energy: [description of chaotic but glamorous behavior]" — shared by the brand and immediately remixable. Community adds their own situations in comments. <strong>Why it works:</strong> Meme templates have enormous organic reach. The shade name becomes cultural shorthand.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">10</div>
+    <div>
+      <div class="content-idea-title">The "Getting Ready Dump" Collab</div>
+      <div><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> 5–7 micro creators each post their "getting ready for a North Coast weekend" photo dump in the same week. All feature Mothernaked products naturally. <strong>Why it works:</strong> Simultaneously flooding feeds from multiple genuine accounts creates the sense that "everyone is using Mothernaked this summer."</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">11</div>
+    <div>
+      <div class="content-idea-title">Packaging ASMR / Texture Close-Up</div>
+      <div><span class="platform-tag pt-tt">TikTok</span><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> No speech, no music. Just extremely close macro shots of the Lip Treat texture, the fragrance bottle, the limited kit packaging — with ambient summer sounds underneath. 30–45 seconds. <strong>Why it works:</strong> ASMR content has reliable high-completion rates. Shows product quality at a level no description can match.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">12</div>
+    <div>
+      <div class="content-idea-title">The "Morning After Summer Party" Reel</div>
+      <div><span class="platform-tag pt-ig">Instagram</span><span class="platform-tag pt-tt">TikTok</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> POV waking up at a North Coast villa. Everything slightly chaotic — beautiful crime scene. Someone reaches for the Lip Treat. No narration. Just morning light, gentle music. <strong>Why it works:</strong> Honest AND aspirational simultaneously. Extremely high shareability.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">13</div>
+    <div>
+      <div class="content-idea-title">Community Reposts: "Your Sweet Chaos Moment"</div>
+      <div><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> Brand reposts 3–5 community photos weekly: "Your Sweet Chaos. Not staged. Not filtered. Not ours to take credit for." Comments are always personal, never generic. <strong>Why it works:</strong> Makes real customers feel celebrated. Incentivizes UGC. Creates authentic word of mouth.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">14</div>
+    <div>
+      <div class="content-idea-title">The Limited Kit Unboxing Series (Non-Influencers)</div>
+      <div><span class="platform-tag pt-tt">TikTok</span><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> Send limited kits to 20 loyal customers — not creators. Ask simply: "Show us your kit." Film their genuine reactions. Compile into a brand reel: "We sent it to real people first." <strong>Why it works:</strong> Reverses the influencer hierarchy. Genuine reactions are more trustworthy than polished reviews.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">15</div>
+    <div>
+      <div class="content-idea-title">The Founder Story: "Why We Named It Sweet Chaos"</div>
+      <div><span class="platform-tag pt-ig">Instagram</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> A rare founder-facing video. The Mothernaked founder(s) talking, casually, about where the summer collection came from. Not a script. Not a studio. A real conversation. <strong>Why it works:</strong> Genuine founder story creates loyalty no ad can buy. Done once authentically, it lives forever.</div>
+    </div>
+  </div>
+
+  <div class="content-idea">
+    <div class="content-idea-num">16</div>
+    <div>
+      <div class="content-idea-title">Bonus: "The Fragrance Bar" Live Story</div>
+      <div><span class="platform-tag pt-ig">Instagram Stories</span></div>
+      <div class="content-idea-details"><strong>Hook:</strong> On launch day, the store sets up a live "fragrance bar." Stories go live showing people smelling both fragrances in-store with real-time reactions. <strong>Why it works:</strong> Live story content creates urgency. Real customer reactions are the most persuasive fragrance marketing available.</div>
+    </div>
+  </div>
+</div>
+
+<!-- S10: INFLUENCER & CREATOR -->
+<div class="band" id="s10">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">10 — Influencer & Creator Ecosystem</div>
+    <h2>The people who make <em>people believe.</em></h2>
+    <p class="lead" style="color:rgba(250,244,237,0.85)">The creator strategy is built on one principle: we want people to genuinely love the product, then talk about it. The brief for every creator starts with the product experience, not the content deliverable.</p>
+
+    <h3>Tier Structure</h3>
+    <table>
+      <thead><tr><th>Tier</th><th>Follower Range</th><th>Role</th><th>Budget Share</th><th>Content Type</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Hero (Macro)</strong></td><td>200K–1M+</td><td>Reach and credibility anchor</td><td>30%</td><td>Hero campaign content, event attendance, story coverage</td></tr>
+        <tr><td><strong>Core (Mid-Tier)</strong></td><td>50K–200K</td><td>Sustained engagement and authenticity</td><td>35%</td><td>Product-integrated lifestyle content, tutorials, reviews</td></tr>
+        <tr><td><strong>Community (Micro)</strong></td><td>5K–50K</td><td>Trust and relatability</td><td>20%</td><td>Organic-feeling content, real reviews, UGC amplification</td></tr>
+        <tr><td><strong>Unexpected</strong></td><td>Any</td><td>Cultural conversation and surprise</td><td>15%</td><td>One-off creative collabs, unexpected category crossovers</td></tr>
+      </tbody>
+    </table>
+
+    <hr class="hr" style="border-color:rgba(255,255,255,0.08)">
+    <h3>Creator Roster — Egypt</h3>
+    <p style="color:rgba(250,244,237,0.7)">Every creator below was chosen because their aesthetic, audience, and energy naturally aligns with Sweet Chaos. No forced fits.</p>
+
+    <!-- HERO MACRO -->
+    <h4>Hero Tier — Macro Creators</h4>
+    <div class="card-grid">
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#E8295C 0%,#FF8C69 60%,#FFB347 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.18);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:white;">AZ</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.3);color:white;padding:3px 8px;border-radius:20px;">Lifestyle · Fashion</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Arwa Zahran</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">Cool-girl core</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> One of Egypt's most trusted aesthetic voices — sits exactly at the intersection of fashion, beauty, and real life that defines Mothernaked's world. <strong>Campaign role:</strong> Hero campaign content, fragrance reveal, event attendance. Her audience converts because she famously refuses deals she doesn't believe in.</div>
+        </div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#7EC8E3 0%,#3A8FB5 60%,#1a4a6b 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.18);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:white;">NY</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.3);color:white;padding:3px 8px;border-radius:20px;">Lifestyle</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Nadine Youssef</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">High-loyalty audience</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> Deeply loyal, highly engaged audience. Warm, relatable tone matches Mothernaked's "friend who happens to make good lip balm" energy. <strong>Campaign role:</strong> Summer lifestyle integrations, North Coast content, kit review. High conversion rate audience.</div>
+        </div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#FFB347 0%,#FF8C69 60%,#E8295C 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.18);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:white;">HM</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.3);color:white;padding:3px 8px;border-radius:20px;">Beauty · Lifestyle</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Habiba Mahmoud</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">Beauty intent</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> Established beauty credibility — her audience takes her product recommendations seriously. <strong>Campaign role:</strong> Lip treat shade reveal, summer routine content. Strong conversion signal with beauty-intent audience.</div>
+        </div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#F9A8C9 0%,#E8295C 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.18);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:white;">DA</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.3);color:white;padding:3px 8px;border-radius:20px;">Lifestyle · Fashion</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Dima Allam</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">Premium lifestyle</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> Premium lifestyle aesthetic that matches the campaign's aspirational but grounded tone. North Coast summer content performs exceptionally. <strong>Campaign role:</strong> "Sun Milk" shade anchor, North Coast content.</div>
+        </div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#FFB347 0%,#E8D5B7 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.25);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:#7a4f00;">HS</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.2);color:rgba(0,0,0,0.6);padding:3px 8px;border-radius:20px;">Lifestyle</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Hana Shawky</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">Aspirational-accessible</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> Aspirational but accessible audience — exactly where Mothernaked wants to live. <strong>Campaign role:</strong> Product lifestyle integration, GRWM content.</div>
+        </div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);padding:0;overflow:hidden;">
+        <div style="height:100px;background:linear-gradient(135deg,#E8295C 0%,#F9A8C9 100%);position:relative;display:flex;align-items:flex-end;padding:12px;">
+          <div style="position:absolute;top:14px;right:14px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,0.18);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:white;">MF</div>
+          <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,0.3);color:white;padding:3px 8px;border-radius:20px;">Beauty · Lifestyle</span>
+        </div>
+        <div style="padding:16px;">
+          <div class="creator-name" style="color:var(--cream)">Menna El Fakahany</div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(232,41,92,0.2);color:var(--peach);padding:2px 8px;border-radius:20px;">Hero Tier</span>
+            <span style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;background:rgba(255,255,255,0.08);color:rgba(250,244,237,0.6);padding:2px 8px;border-radius:20px;">Highest purchase intent</span>
+          </div>
+          <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she fits:</strong> Highly trusted beauty voice. Her audience specifically follows her for product recommendations — highest purchase-intent on this list. <strong>Campaign role:</strong> Detailed shade review, fragrance experience content.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MID-TIER -->
+    <h4 style="margin-top:40px;">Core Tier — Mid-Tier Creators</h4>
+    <div class="card-grid">
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7EC8E3,#FFB347);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">NE</div>
+        <div class="creator-name" style="color:var(--cream)">Nourhan Eissa</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle / Beauty</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Mid-size following with disproportionately high engagement. Content feels genuinely personal. <strong>Role:</strong> "Getting Ready Dump" collab, kit unboxing. <strong>Impact:</strong> High engagement rate translates to strong social proof.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FABEA0,#FF8C69);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">NA</div>
+        <div class="creator-name" style="color:var(--cream)">Nourhan Ahmed</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Warm, relatable energy that matches the campaign's "seen" feeling strategy perfectly. <strong>Role:</strong> Summer lifestyle content, shade try-on. <strong>Impact:</strong> Strong relatability signal for primary audience.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#7EC8E3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">PE</div>
+        <div class="creator-name" style="color:var(--cream)">Perry Eissa</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle / Fashion</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Cool, editorial eye with a genuinely engaged following. Content quality matches campaign aesthetic. <strong>Role:</strong> Visual product content, fragrance ambient piece. <strong>Impact:</strong> Elevates campaign's visual language.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#3A8FB5,#7EC8E3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">FK</div>
+        <div class="creator-name" style="color:var(--cream)">Farah Kamal</div>
+        <div class="creator-handle">Mid-Tier | Beauty / Skincare</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Beauty-specific audience with high product interest. Her clean beauty alignment is natural, not performed. <strong>Role:</strong> Skincare meets cosmetics content, SPF story. <strong>Impact:</strong> Credibility with the wellness-conscious millennial segment.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FFB347,#E8295C);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">LT</div>
+        <div class="creator-name" style="color:var(--cream)">Lina Tahtawy</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Aspirational but grounded lifestyle content with strong summer performance history. <strong>Role:</strong> North Coast content, First Light shade feature. <strong>Impact:</strong> Reaches the "planning her summer" audience at peak intent moment.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#FABEA0);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">NK</div>
+        <div class="creator-name" style="color:var(--cream)">Nouran Khalifa</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle / Fashion</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Fashion-beauty crossover with a sophisticated aesthetic that elevates the campaign's premium positioning. <strong>Role:</strong> Limited kit feature, styling-meets-beauty content. <strong>Impact:</strong> Premium segment reach.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7EC8E3,#E8295C);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">BI</div>
+        <div class="creator-name" style="color:var(--cream)">Berna Ibrahim</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Her authentic, humor-forward content style aligns with the "slightly chaotic, most endearing" brand personality. <strong>Role:</strong> Speed run TikTok, bag spill content. <strong>Impact:</strong> Gen Z reach with high share rate.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FFB347,#FABEA0);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">MW</div>
+        <div class="creator-name" style="color:var(--cream)">Malak Waleed</div>
+        <div class="creator-handle">Mid-Tier | Beauty / Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Natural, skin-forward aesthetic with genuine interest in clean beauty. Her product recommendations carry trust. <strong>Role:</strong> Product review, "before and after summer routine" content. <strong>Impact:</strong> Purchase-intent conversion for beauty segment.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#E8295C,#3A8FB5);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">AA</div>
+        <div class="creator-name" style="color:var(--cream)">Amina Amr</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Warm personality, genuinely relatable content, strong community interaction. Embodies the campaign's "seen" emotional objective. <strong>Role:</strong> Community round-up content, summer journal-style content. <strong>Impact:</strong> Strong emotional resonance with primary audience.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#FFB347);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">RR</div>
+        <div class="creator-name" style="color:var(--cream)">Reem Raafat</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle / Travel</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Travel and lifestyle content that maps perfectly onto summer North Coast storytelling. <strong>Role:</strong> North Coast adventure content with products naturally in frame. <strong>Impact:</strong> Reaches the "summer planner" audience.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FABEA0,#7EC8E3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">GA</div>
+        <div class="creator-name" style="color:var(--cream)">Gannah Anwar</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Fresh, youthful energy that speaks directly to the Gen Z discoverer segment. <strong>Role:</strong> TikTok challenge content, shade filter participation. <strong>Impact:</strong> Gen Z audience acquisition.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#3A8FB5,#FFB347);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">KM</div>
+        <div class="creator-name" style="color:var(--cream)">Kenzy Mamdouh</div>
+        <div class="creator-handle">Mid-Tier | Lifestyle / Fashion</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Cool, fashion-forward aesthetic. Her audience responds well to beauty products positioned as lifestyle accessories. <strong>Role:</strong> Styling + beauty content, Midnight Bloom shade feature. <strong>Impact:</strong> Fashion crossover audience.</div>
+      </div>
+    </div>
+
+    <!-- MICRO / NICHE -->
+    <h4 style="margin-top:40px;">Community Tier — Micro & Niche Creators</h4>
+    <div class="card-grid">
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FFB347,#FF8C69);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">YS</div>
+        <div class="creator-name" style="color:var(--cream)">Yassyt</div>
+        <div class="creator-handle">Micro | Niche Cool-Girl</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Cult following among the most taste-making segment of the audience. Her endorsement carries disproportionate cultural weight. <strong>Role:</strong> Bag spill content, organic product feature. <strong>Impact:</strong> Cultural legitimacy signal.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#E8295C,#FABEA0);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">MH</div>
+        <div class="creator-name" style="color:var(--cream)">Malak Hassan</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Genuine, unfiltered content energy. Her audience knows she only recommends things she actually uses. <strong>Role:</strong> Real review, non-creator kit unboxing series. <strong>Impact:</strong> Highest authenticity signal.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7EC8E3,#F9A8C9);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">ST</div>
+        <div class="creator-name" style="color:var(--cream)">Sarah Taha</div>
+        <div class="creator-handle">Micro | Lifestyle / Beauty</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Beauty-focused content with a natural, warm aesthetic. Highly engaged micro community. <strong>Role:</strong> Shade try-on, morning routine content. <strong>Impact:</strong> Warm engagement from beauty-intent audience.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#3A8FB5,#F9A8C9);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">PA</div>
+        <div class="creator-name" style="color:var(--cream)">Palactapus</div>
+        <div class="creator-handle">Micro | Art / Niche</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Creative, art-adjacent audience. The unexpected creator who lends the campaign cultural credibility beyond the beauty bubble. <strong>Role:</strong> Product as art object content, aesthetic campaign imagery. <strong>Impact:</strong> Cross-category cultural reach.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FFB347,#FABEA0);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">LE</div>
+        <div class="creator-name" style="color:var(--cream)">Laila Ezzat</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Warm, real-life lifestyle content. Feels like the "real person" recommendation the audience trusts most. <strong>Role:</strong> Getting ready content, summer routine. <strong>Impact:</strong> Organic authenticity for community phase.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#E8295C,#7EC8E3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">RA</div>
+        <div class="creator-name" style="color:var(--cream)">Rawan Atef</div>
+        <div class="creator-handle">Micro | Beauty / Skincare</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Strong skincare interest aligns with Mothernaked's skin-first positioning. Trusted voice in the clean beauty micro-community. <strong>Role:</strong> SPF and skin content, shade review. <strong>Impact:</strong> Credibility with wellness-conscious segment.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#3A8FB5);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">FE</div>
+        <div class="creator-name" style="color:var(--cream)">Farah Emara</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Playful, chaotic energy that embodies the campaign's "sweet chaos" personality most authentically. <strong>Role:</strong> Meme content, bag spill, speed run TikTok. <strong>Impact:</strong> Humor-driven share rate.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FABEA0,#E8295C);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">NY2</div>
+        <div class="creator-name" style="color:var(--cream)">Nour Yasser</div>
+        <div class="creator-handle">Micro | Beauty / Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Emerging voice with rapidly growing engagement. Her audience discovers beauty products through her. <strong>Role:</strong> First shade reveal content, early access feature. <strong>Impact:</strong> Emerging audience acquisition.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7EC8E3,#FFB347);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">JF</div>
+        <div class="creator-name" style="color:var(--cream)">Jala Fekry</div>
+        <div class="creator-handle">Micro | Niche / Art-Adjacent</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Aesthetic-first creator with a carefully curated audience. Her content looks like campaign photography without trying. <strong>Role:</strong> Fragrance ambient content, visual storytelling. <strong>Impact:</strong> Visual elevation, editorial credibility.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FF8C69,#F9A8C9);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">HK</div>
+        <div class="creator-name" style="color:var(--cream)">Habiba Karargy</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Community-trusted lifestyle voice. Warm, genuine, and loyal audience. <strong>Role:</strong> Summer routine, product integration. <strong>Impact:</strong> Word-of-mouth amplification.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#3A8FB5,#E8295C);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">SM</div>
+        <div class="creator-name" style="color:var(--cream)">Shahd Makkah</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Natural, unforced content style. Her product features never feel paid, which is exactly what the campaign needs. <strong>Role:</strong> Organic product integration, UGC-style content. <strong>Impact:</strong> Authenticity signal for skeptical Gen Z audience.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#FFB347,#7EC8E3);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">AAy</div>
+        <div class="creator-name" style="color:var(--cream)">Amina Ayoub</div>
+        <div class="creator-handle">Micro | Beauty</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Beauty-specific micro content with a growing, highly engaged community. Her audience is here for product discovery. <strong>Role:</strong> Shade review, ASMR texture content. <strong>Impact:</strong> Direct purchase conversion.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#FF8C69);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:white;margin-bottom:12px;">MAm</div>
+        <div class="creator-name" style="color:var(--cream)">Mawada Amir</div>
+        <div class="creator-handle">Micro | Lifestyle</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Playful, warm energy with strong community interaction. Embodies the campaign personality naturally. <strong>Role:</strong> Fun, personality-forward content. <strong>Impact:</strong> Engagement-driven awareness.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#E8D5B7,#FFB347);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:16px;color:#7a4f00;margin-bottom:12px;">JW</div>
+        <div class="creator-name" style="color:var(--cream)">Jamila Walid</div>
+        <div class="creator-handle">Micro | Lifestyle / Aesthetic</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Curated, visual-first lifestyle content. Natural aesthetics that complement the campaign's warm palette. <strong>Role:</strong> Visual content, product styling. <strong>Impact:</strong> Aesthetic elevation, saves-driven awareness.</div>
+      </div>
+    </div>
+
+    <!-- UNEXPECTED TIER -->
+    <h4 style="margin-top:40px;">Unexpected Tier — Cultural Collaborators</h4>
+    <div class="card-grid">
+
+      <!-- REINA ARIS — STRONGEST RECOMMENDATION -->
+      <div class="creator-card" style="background:rgba(232,41,92,0.12);border-color:rgba(232,41,92,0.3);border-width:2px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+          <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#E8295C,#FF8C69);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;">RA</div>
+          <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--hot-pink);background:rgba(232,41,92,0.15);padding:4px 10px;border-radius:20px;">⭐ Strongest Recommendation</span>
+        </div>
+        <div class="creator-name" style="color:var(--cream)">Reina Aris</div>
+        <div class="creator-handle">@reinaaris | Macro | Lebanese — Strong Egyptian Audience</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why she is the strongest recommendation:</strong> Reina Aris has built one of the most organically connected relationships with Egyptian audiences of any non-Egyptian creator. She summers on the North Coast every year, consistently supports and features local Egyptian brands, and has a natural aesthetic that aligns perfectly with Mothernaked's world. Her Lebanese background is not a barrier — it is an asset. She brings regional credibility while speaking directly to the Egyptian audience, and her association signals that Mothernaked has earned cross-border cultural relevance. <strong>Role:</strong> Hero fragrance reveal — Sea Fog or Desert After Dark, both of which have strong resonance with her North Coast summer narrative. Campaign event attendance as a featured guest. North Coast lifestyle content with full product integration. <strong>Expected impact:</strong> Among the highest reach and conversion of any creator on this list. Her Egyptian audience is loyal, deeply engaged, and at the exact intersection of aspirational and local that makes Mothernaked win.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F9A8C9,#E8295C);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">LF</div>
+        <div class="creator-name" style="color:var(--cream)">Lella Fadda</div>
+        <div class="creator-handle">Egyptian Singer | Music / Youth Culture</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> A female Egyptian singer in the campaign expands Mothernaked beyond beauty into youth culture and music culture. The "Desert After Dark" fragrance is a natural fit for a music collaboration. <strong>Role:</strong> Create or curate the "Desert After Dark" sound playlist — released as official campaign audio alongside the fragrance. One social feature of the campaign products in her own voice, not a scripted brief. <strong>Impact:</strong> Opens the campaign to music and youth culture audiences. Cultural reach no beauty creator can match. Makes the fragrance launch feel like a moment, not a product drop.</div>
+      </div>
+
+      <div class="creator-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7EC8E3,#3A8FB5);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:18px;color:white;margin-bottom:12px;">NW</div>
+        <div class="creator-name" style="color:var(--cream)">Dr. Nouran Waleed</div>
+        <div class="creator-handle">Egyptian Dermatologist | Skincare Authority</div>
+        <div class="creator-desc" style="color:rgba(250,244,237,0.65)"><strong>Why:</strong> Provides the clinical credibility that makes Mothernaked's SPF and clean formula claims unassailable. The wellness-conscious millennial converts on product truth — Dr. Nouran Waleed provides exactly that. <strong>Role:</strong> One educational series: "What actually happens to your lip barrier in Egyptian summer heat." Naturally leads to Lip Treat recommendation. Affiliate tracking code. <strong>Impact:</strong> Highest credibility signal on the entire roster. Converts the skeptical buyer who needs evidence, not aesthetics.</div>
+      </div>
+    </div>
+
+    <hr class="hr" style="border-color:rgba(255,255,255,0.08)">
+    <h3>Creator Briefing Philosophy</h3>
+    <p style="color:rgba(250,244,237,0.7)">Every creator receives a physical creative brief document — printed on textured paper, packaged with their PR box. The brief is titled "Your Summer, Not Ours." It says: here is what Sweet Chaos means to us. Here is the product. Here is a list of things we'd love you NOT to say (brand-speak phrases). The rest is yours. We only ask for one approval right: that you don't misrepresent an ingredient claim. Everything else is your creative work. We trust you.</p>
+    <p style="color:rgba(250,244,237,0.7)">This brief philosophy produces better content. Creators who feel trusted produce authentic work. Authentic work converts.</p>
+  </div>
+</div>
+
+<!-- S11: PR STRATEGY -->
+<div class="section" id="s11">
+  <div class="section-header">
+    <div class="section-eyebrow">11 — PR Strategy</div>
+    <h2>Making the media tell our <em>story.</em></h2>
+  </div>
+  <p class="lead">PR for Sweet Chaos is not about getting coverage. It is about creating the moments that make coverage inevitable.</p>
+
+  <!-- PR PACKAGE VISUAL -->
+  <h3>PR Package Design — Visual Reference</h3>
+  <div class="pr-box">
+    <div class="pr-ribbon"></div>
+    <div style="width:200px;height:200px;background:var(--cream);border:2px solid var(--sand);border-radius:4px;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(0,0,0,0.08);flex-direction:column;gap:8px;position:relative;">
+      <div style="position:absolute;top:-1px;left:50%;transform:translateX(-50%);width:60px;height:4px;background:linear-gradient(90deg,var(--hot-pink),var(--soft-coral));border-radius:0 0 2px 2px;"></div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--black);letter-spacing:1px;">SWEET</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--hot-pink);line-height:0.8;letter-spacing:1px;">CHAOS</div>
+      <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--text-mid);text-transform:uppercase;margin-top:4px;">Mothernaked</div>
+    </div>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+      <div style="width:50px;height:70px;background:linear-gradient(180deg,#FABEA0,#FF8C69);border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.1);"></div>
+      <div style="width:50px;height:50px;background:linear-gradient(180deg,#7EC8E3,#3A8FB5);border-radius:50%;box-shadow:0 4px 12px rgba(0,0,0,0.1);"></div>
+      <div style="width:50px;height:70px;background:linear-gradient(180deg,#F9A8C9,#E8295C);border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.1);"></div>
+    </div>
+    <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--text-mid);">Cream outer box · Campaign palette ribbon · Tissue paper in peach + sky blue · Products nested in sand-tone crinkle fill</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:32px 0;">
+    <div style="background:var(--warm-white);border:1px solid var(--border);padding:28px;">
+      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:12px;">Box exterior</div>
+      <p style="font-size:13px;color:var(--text-mid);margin-bottom:0;">Cream rigid box with debossed "Sweet Chaos" in Bebas Neue. Campaign color ribbon. No logos on the outside — just the name and the color story. Feels like receiving a gift from a stylish friend, not a brand package.</p>
+    </div>
+    <div style="background:var(--warm-white);border:1px solid var(--border);padding:28px;">
+      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:12px;">Interior contents</div>
+      <p style="font-size:13px;color:var(--text-mid);margin-bottom:0;">Full collection · Handwritten-style note with a personal reference · Analog item (polaroid or scented card) · "Your Summer, Not Ours" brief document · NDA card for Tease Phase recipients.</p>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h3>PR Package Timing</h3>
+      <ul class="styled">
+        <li><strong>Week -2:</strong> Top 15 creators, under NDA, receive box with sealed interior labeled "Open [launch date]"</li>
+        <li><strong>Week -1:</strong> Mid-tier creators receive full unboxable package</li>
+        <li><strong>Launch Week:</strong> Micro creators and press receive digital kit + physical follows</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Media Targets & Pitch Angles</h3>
+      <ul class="styled">
+        <li><strong>Scene Now / Cairo Scene:</strong> "The Egyptian beauty brand making summer feel like yours again" — lifestyle angle</li>
+        <li><strong>Cosmopolitan Middle East:</strong> "What does Egyptian summer smell like?" — fragrance story</li>
+        <li><strong>Local lifestyle & culture platforms:</strong> Founder story, cultural commentary on local brand pride</li>
+        <li><strong>Beauty editors at regional publications:</strong> Clean beauty formulated for the MENA climate — product truth angle</li>
+      </ul>
+      <h4>PR Story Angles (Pitch-Ready)</h4>
+      <ul class="styled">
+        <li>"Why Egyptian women are choosing local beauty this summer"</li>
+        <li>"The brand that named a fragrance after the desert at night and made it luxury"</li>
+        <li>"Clean beauty built for 45°C heat — the gap Mothernaked is filling"</li>
+        <li>"The anti-perfection beauty campaign of Egyptian Summer '26"</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- S12: EVENT & ACTIVATION -->
+<div class="section" id="s12">
+  <div class="section-header">
+    <div class="section-eyebrow">12 — Event & Activation Strategy</div>
+    <h2>The night they won't <em>stop talking about.</em></h2>
+  </div>
+  <p class="lead">The Mothernaked Summer '26 launch event is not a press conference or a generic branded experience. It is something else entirely — and it happens exactly where our audience is.</p>
+
+  <h3>The Concept: "The Sweet Chaos Night" — North Coast</h3>
+  <p>An intimate late-night gathering at a private villa or compound on the North Coast — starting at 11pm, designed to feel like the very best kind of summer night. Not a branded event. A branded moment within a real experience. Location: a North Coast villa with access to a private beach or sea view — the kind of space that becomes the campaign.</p>
+
+  <!-- EVENT LAYOUT VISUAL -->
+  <div style="background:linear-gradient(160deg,#E8F6FC,#FAF4ED);border:1px solid var(--border);border-radius:4px;padding:32px;margin:24px 0;position:relative;overflow:hidden;">
+    <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:20px;">Event layout — North Coast villa</div>
+    <!-- simplified floor plan -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;gap:10px;max-width:640px;">
+      <!-- SEA -->
+      <div style="grid-column:1/4;background:linear-gradient(180deg,#7EC8E3,#3A8FB5);border-radius:4px;padding:14px;text-align:center;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:white;text-transform:uppercase;opacity:0.8;">~ The Sea ~</div>
+        <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(255,255,255,0.5);margin-top:3px;">polaroid wall · 6am sunrise moment</div>
+      </div>
+      <!-- zone 1 -->
+      <div style="background:linear-gradient(135deg,#FFF1A8,#FABEA0);border-radius:4px;padding:16px;text-align:center;">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;color:var(--black);">Kit Arrival</div>
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(100,60,0,0.6);text-transform:uppercase;margin-top:4px;">entrance · unboxing · 11pm</div>
+      </div>
+      <!-- zone 2 -->
+      <div style="background:linear-gradient(135deg,#E8F6FC,#7EC8E3);border-radius:4px;padding:16px;text-align:center;">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;color:#1a4a6b;">Fragrance Bar</div>
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(26,74,107,0.6);text-transform:uppercase;margin-top:4px;">terrace · blind test · 11pm–12am</div>
+      </div>
+      <!-- zone 3 -->
+      <div style="background:linear-gradient(135deg,#F9A8C9,#E8295C);border-radius:4px;padding:16px;text-align:center;">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;color:white;">The Party</div>
+        <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(255,255,255,0.7);text-transform:uppercase;margin-top:4px;">main space · DJ · 12am–2am</div>
+      </div>
+    </div>
+    <!-- legend -->
+    <div style="display:flex;gap:16px;margin-top:16px;flex-wrap:wrap;">
+      <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:#3A8FB5;"></div><span style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-mid);">Sea Fog scent zone</span></div>
+      <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:#FFB347;"></div><span style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-mid);">Arrival / gifting</span></div>
+      <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:#E8295C;"></div><span style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-mid);">Party / DJ space</span></div>
+      <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:#7EC8E3;"></div><span style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-mid);">Fragrance blind test</span></div>
+    </div>
+  </div>
+
+  <hr class="hr">
+  <div class="two-col">
+    <div>
+      <h3>Guest Journey</h3>
+      <div class="phase-block">
+        <div class="phase-label">Arrival — 11:00 PM</div>
+        <div class="phase-title">The Unboxing Moment</div>
+        <p>Guests arrive by the sea. They receive their personal Sweet Chaos kit at the entrance — cream box with their name. Inside: the full collection, a "you're a [shade]" card, and the night's playlist QR code. First content moment happens here organically.</p>
+      </div>
+      <div class="phase-block">
+        <div class="phase-label">11:00–12:00 AM</div>
+        <div class="phase-title">The Sensory Station</div>
+        <p>A fragrance station on the terrace overlooking the water. Guests experience "Sea Fog" and "Desert After Dark" blind — no labels. The sea air becomes part of the Sea Fog experience. A photographer captures reactions without posing anyone.</p>
+      </div>
+      <div class="phase-block">
+        <div class="phase-label">12:00–2:00 AM</div>
+        <div class="phase-title">The Party</div>
+        <p>The DJ plays the "Desert After Dark" mix — created for the launch by Lella Fadda. The North Coast setting makes every shot feel like campaign photography. Products integrated naturally. The brand photographer documents everything in film style.</p>
+      </div>
+      <div class="phase-block">
+        <div class="phase-label">2:00–3:30 AM</div>
+        <div class="phase-title">The Chaos Peak</div>
+        <p>A polaroid station on the beach. Guests take photos, receive them, the brand gets a copy to display. A "wall of Sweet Chaos" builds by the water. The most beautiful content set piece of the evening.</p>
+      </div>
+    </div>
+    <div>
+      <h3>Guest List Philosophy</h3>
+      <p>60 people. Not 200. Intimacy is the strategy. The guest split:</p>
+      <ul class="styled">
+        <li><strong>20 macro and mid-tier creators</strong> — selected for aesthetic fit and genuine love of the brand, not just reach</li>
+        <li><strong>15 niche cool-girl and micro creators</strong> — the most culturally credible voices who drive the inner circle</li>
+        <li><strong>10 press and media contacts</strong> — warm relationships only, pitched in advance with story angle</li>
+        <li><strong>10 genuine Mothernaked community members</strong> — selected from loyal customers via DM submissions, the most powerful social proof at any event</li>
+        <li><strong>5 brand partners and retail buyers</strong> — attending as guests, not as vendors</li>
+      </ul>
+
+      <h3>North Coast Setting — Content Moments</h3>
+      <ul class="styled">
+        <li>Kit unboxing on the sand at arrival</li>
+        <li>Fragrance blind test with the actual sea air as context</li>
+        <li>The "Desert After Dark" DJ set with the beach behind it</li>
+        <li>Polaroid wall built against a whitewashed villa wall</li>
+        <li>6am sea walk moment for those who stay for sunrise — the most shareable content of the entire summer campaign</li>
+        <li>Film photography throughout by a dedicated campaign photographer</li>
+      </ul>
+
+      <h3>North Coast Partnerships for Event</h3>
+      <ul class="styled">
+        <li><strong>Local North Coast F&B brand</strong> — custom drinks: "First Light" mocktail, "Midnight Bloom" cocktail</li>
+        <li><strong>Local florist</strong> — installations in campaign palette</li>
+        <li><strong>Villa or compound venue partner</strong> — co-promotion on their channels</li>
+        <li><strong>Lella Fadda</strong> — provides the "Desert After Dark" mix for the evening</li>
+      </ul>
+
+      <h3>Budget Estimate (Event Only)</h3>
+      <div class="budget-row"><span class="budget-label">North Coast villa venue (one night)</span><span><span class="budget-amount">EGP 50,000–100,000</span></span></div>
+      <div class="budget-row"><span class="budget-label">F&B / catering</span><span><span class="budget-amount">EGP 30,000–50,000</span></span></div>
+      <div class="budget-row"><span class="budget-label">Event design / florals / decor</span><span><span class="budget-amount">EGP 25,000–40,000</span></span></div>
+      <div class="budget-row"><span class="budget-label">Photography / videography</span><span><span class="budget-amount">EGP 15,000–25,000</span></span></div>
+      <div class="budget-row"><span class="budget-label">DJ / audio (Lella Fadda collab)</span><span><span class="budget-amount">EGP 15,000–30,000</span></span></div>
+      <div class="budget-row"><span class="budget-label">Gifting (60 kits)</span><span><span class="budget-amount">EGP 30,000–50,000</span></span></div>
+      <div class="budget-row" style="border-bottom:none;font-weight:600"><span class="budget-label" style="color:var(--black);font-weight:600">Total Event Estimate</span><span><span class="budget-amount" style="color:var(--hot-pink)">EGP 165,000–295,000</span></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- S13: RETAIL EXPERIENCE -->
+<div class="band" id="s13">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">13 — Retail Experience</div>
+    <h2>The store becomes the <em>campaign.</em></h2>
+    <p class="lead" style="color:rgba(250,244,237,0.85)">Physical retail is the highest-converting touchpoint the brand has. Walking into the store during Sweet Chaos should feel like walking into the campaign itself.</p>
+
+    <!-- WINDOW DISPLAY VISUAL -->
+    <h3>Window Display — Visual Reference</h3>
+    <div class="store-window">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,var(--sky-light) 0%,var(--cream) 100%);"></div>
+      <div style="position:relative;text-align:center;width:100%;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--ocean);margin-bottom:16px;">Mothernaked Summer '26</div>
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:56px;color:var(--black);line-height:0.9;margin-bottom:16px;">SWEET<br><span style="color:var(--hot-pink);">CHAOS</span></div>
+        <div style="display:flex;justify-content:center;gap:16px;margin-top:24px;">
+          <div style="width:48px;height:68px;background:linear-gradient(180deg,#FABEA0,#FF8C69);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,0.12);"></div>
+          <div style="width:48px;height:48px;background:linear-gradient(135deg,#7EC8E3,#3A8FB5);border-radius:50%;box-shadow:0 8px 24px rgba(0,0,0,0.12);margin-top:10px;"></div>
+          <div style="width:48px;height:68px;background:linear-gradient(180deg,#F9A8C9,#E8295C);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,0.12);"></div>
+        </div>
+        <div style="font-family:'Playfair Display',serif;font-size:14px;font-style:italic;color:var(--text-mid);margin-top:16px;">"You melted. You still won."</div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:rgba(250,244,237,0.7);">Window concept: "The Bag Spill" — campaign products artfully spilled across the window floor, surrounded by campaign palette color blocks and one key tagline. Stops foot traffic. Creates a content moment from the street. Reference: Rhode Skin's minimalist window builds scaled up with Egyptian color energy.</p>
+
+    <!-- STORE LAYOUT VISUAL -->
+    <h3>Store Layout — Visual Mockup</h3>
+    <div style="background:linear-gradient(160deg,var(--sky-light),var(--cream));border:1px solid rgba(255,255,255,0.3);border-radius:4px;padding:28px;margin:24px 0;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#7EC8E3,#E8295C,#FFB347);"></div>
+      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:18px;">Store floor plan — Sweet Chaos activation zones</div>
+      <div style="display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto;gap:8px;max-width:100%;">
+        <!-- window display full width -->
+        <div style="grid-column:1/4;background:linear-gradient(90deg,#7EC8E3,#5BAFD6);border-radius:3px;padding:12px;display:flex;align-items:center;gap:16px;">
+          <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:white;text-transform:uppercase;white-space:nowrap;">→ Window Display</div>
+          <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(255,255,255,0.65);">"The Bag Spill" installation · campaign palette blocks · tagline</div>
+        </div>
+        <!-- sweet chaos zone -->
+        <div style="background:linear-gradient(135deg,#FABEA0,#FFB347);border-radius:3px;padding:14px;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:14px;color:var(--black);">Sweet Chaos Zone</div>
+          <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(100,60,0,0.65);margin-top:4px;line-height:1.5;">Full collection display<br>campaign imagery<br>beach-towel surface texture</div>
+        </div>
+        <!-- fragrance station -->
+        <div style="background:linear-gradient(135deg,#E8F6FC,#7EC8E3);border-radius:3px;padding:14px;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:14px;color:#1a4a6b;">Fragrance Station</div>
+          <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(26,74,107,0.65);margin-top:4px;line-height:1.5;">Sea Fog + Desert After Dark<br>ambient sound per scent<br>sampling strips</div>
+        </div>
+        <!-- polaroid wall -->
+        <div style="background:linear-gradient(135deg,#F9A8C9,#E8295C);border-radius:3px;padding:14px;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:14px;color:white;">Polaroid Wall</div>
+          <div style="font-family:'DM Mono',monospace;font-size:7px;color:rgba(255,255,255,0.7);margin-top:4px;line-height:1.5;">Community UGC printed<br>updated weekly<br>tag to be featured</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT DISPLAY VISUAL -->
+    <h3>Product Display — Visual Reference</h3>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0;">
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:24px;text-align:center;border-radius:2px;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--peach);margin-bottom:16px;">Lip treat display</div>
+        <div style="display:flex;justify-content:center;gap:8px;margin-bottom:12px;">
+          <div style="width:32px;height:48px;background:linear-gradient(180deg,#E8F6FC,#7EC8E3);border-radius:4px;"></div>
+          <div style="width:32px;height:48px;background:linear-gradient(180deg,#F9A8C9,#E8295C);border-radius:4px;"></div>
+          <div style="width:32px;height:48px;background:linear-gradient(180deg,#FABEA0,#FFB347);border-radius:4px;"></div>
+        </div>
+        <p style="font-size:11px;color:rgba(250,244,237,0.5);margin-bottom:0;">3 shades displayed vertically on a sand-tone surface with shade name cards in DM Mono below each</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:24px;text-align:center;border-radius:2px;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--peach);margin-bottom:16px;">Fragrance station</div>
+        <div style="display:flex;justify-content:center;gap:12px;margin-bottom:12px;">
+          <div style="width:36px;height:60px;background:linear-gradient(180deg,rgba(126,200,227,0.4),rgba(58,143,181,0.8));border-radius:6px;border:1px solid rgba(255,255,255,0.2);"></div>
+          <div style="width:36px;height:60px;background:linear-gradient(180deg,rgba(255,179,71,0.4),rgba(255,140,105,0.8));border-radius:6px;border:1px solid rgba(255,255,255,0.2);"></div>
+        </div>
+        <p style="font-size:11px;color:rgba(250,244,237,0.5);margin-bottom:0;">Ambient sound design plays softly near each fragrance — Sea Fog audio near one, Desert After Dark near the other</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:24px;text-align:center;border-radius:2px;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--peach);margin-bottom:16px;">Polaroid wall</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-bottom:12px;">
+          <div style="width:28px;height:34px;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.2);"></div>
+          <div style="width:28px;height:34px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);transform:rotate(2deg);"></div>
+          <div style="width:28px;height:34px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);transform:rotate(-1deg);"></div>
+          <div style="width:28px;height:34px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);transform:rotate(1.5deg);"></div>
+        </div>
+        <p style="font-size:11px;color:rgba(250,244,237,0.5);margin-bottom:0;">Real community UGC printed as polaroids and displayed — updated weekly. Customers who tag @mothernakedskin get featured</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <h3>Bundle Strategy</h3>
+        <ul class="styled">
+          <li><strong>The Road Trip Kit:</strong> All 3 lip treats + travel-size fragrance + one accessory — designed for the North Coast drive. Named after the experience.</li>
+          <li><strong>The Night Kit:</strong> Midnight Bloom lip treat + Desert After Dark fragrance + one skin product — "for the people who come alive after dark."</li>
+          <li><strong>The Morning Kit:</strong> First Light lip treat + Sea Fog fragrance + tinted moisturizer — "for people who actually wake up to watch the sea."</li>
+          <li><strong>The Limited Edition Sweet Chaos Kit:</strong> All hero products in campaign packaging + polaroid element + "Sweet Chaos Summer Card" — limited to 500 units, numbered. The collector item of the campaign.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Packaging Inserts</h3>
+        <ul class="styled">
+          <li>A small card: "You are officially a [shade name] person." — based on which product they bought</li>
+          <li>A QR code linking to the campaign playlist and hero film</li>
+          <li>A handwritten-feeling note from the Mothernaked team</li>
+          <li>A mailing-list signup framed as: "Join the chaos. We'll send you things before anyone else."</li>
+        </ul>
+        <h3>Staff Briefing</h3>
+        <p>Every in-store team member knows the story behind every product name. They can tell customers why it's called "Desert After Dark." That conversation is the best marketing money can't buy.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S14: WEBSITE -->
+<div class="section" id="s14">
+  <div class="section-header">
+    <div class="section-eyebrow">14 — Website Experience</div>
+    <h2>The campaign <em>you can shop.</em></h2>
+  </div>
+  <p class="lead">The website during Sweet Chaos should feel like entering the campaign — not landing on a product page that happens to have campaign images.</p>
+
+  <!-- WEBSITE MOCKUP -->
+  <h3>Homepage — Visual Mockup</h3>
+  <div class="mockup-frame">
+    <div class="mockup-bar">
+      <div class="mockup-dot" style="background:#ff5f57;"></div>
+      <div class="mockup-dot" style="background:#febc2e;"></div>
+      <div class="mockup-dot" style="background:#28c840;"></div>
+      <div style="flex:1;text-align:center;font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,0.4);">mothernaked.com</div>
+    </div>
+    <div class="mockup-content" style="padding:0;background:linear-gradient(160deg,#1a4a6b 0%,#0d2d42 60%,#1a1a2e 100%);min-height:400px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:60px 40px;">
+      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:rgba(250,190,160,0.6);margin-bottom:16px;">Mothernaked Summer '26</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--cream);line-height:0.9;margin-bottom:12px;">SWEET<br><span style="color:var(--sunset-pink);">CHAOS</span></div>
+      <div style="font-family:'Playfair Display',serif;font-size:18px;font-style:italic;color:rgba(250,244,237,0.7);margin-bottom:32px;">The Drop is live.</div>
+      <div style="background:var(--hot-pink);color:white;padding:14px 40px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;">Shop Sweet Chaos →</div>
+      <div style="margin-top:20px;font-family:'DM Mono',monospace;font-size:10px;color:rgba(250,190,160,0.4);letter-spacing:2px;">Limited Kit: 247 of 500 remaining</div>
+    </div>
+  </div>
+
+  <!-- TEASE WEBSITE MOCKUP -->
+  <h3>Pre-Launch — Locked Collection Page</h3>
+  <div class="mockup-frame">
+    <div class="mockup-bar">
+      <div class="mockup-dot" style="background:#ff5f57;"></div>
+      <div class="mockup-dot" style="background:#febc2e;"></div>
+      <div class="mockup-dot" style="background:#28c840;"></div>
+      <div style="flex:1;text-align:center;font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,0.4);">mothernaked.com</div>
+    </div>
+    <div class="mockup-content" style="background:linear-gradient(135deg,var(--sky-light),var(--cream));min-height:340px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:40px;">
+      <div style="width:48px;height:48px;border:2px solid var(--hot-pink);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:24px;">
+        <div style="font-size:20px;color:var(--hot-pink);">●</div>
+      </div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--black);">Something is dropping.</div>
+      <div style="font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--text-mid);margin-top:8px;margin-bottom:28px;">Summer '26 is almost here.</div>
+      <div style="display:flex;gap:12px;align-items:center;background:white;border:1px solid var(--border);padding:12px 20px;border-radius:2px;max-width:360px;width:100%;">
+        <input type="email" placeholder="your email" style="border:none;outline:none;flex:1;font-size:13px;font-family:'DM Sans',sans-serif;background:transparent;">
+        <div style="background:var(--hot-pink);color:white;padding:8px 16px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;cursor:pointer;">Get Early Access</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h3>Campaign Landing Page</h3>
+      <ul class="styled">
+        <li><strong>URL:</strong> mothernaked.com/sweetchaos — standalone editorial experience</li>
+        <li>The campaign story, product introductions with narrative behind each name, the hero film, creator content embedded, live UGC feed</li>
+        <li>No typical product grid — each product introduced with its story first, specs second</li>
+        <li>Ambient summer audio plays softly on the landing page — toggleable</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The Mood Selector</h3>
+      <p>"What's your summer?" — three clicks corresponding to the three shade worlds (morning / day / night) that filter the collection to the most relevant products. Personalization without requiring an account.</p>
+      <h3>Email Capture (Reinvented)</h3>
+      <p>Not "Subscribe for 10% off." Instead: "Tell us your summer. Get exclusive drops before anyone else." — the reward is access, not discount. Preserves brand positioning while building the email list.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S15: CRM -->
+<div class="section" id="s15">
+  <div class="section-header">
+    <div class="section-eyebrow">15 — CRM Strategy</div>
+    <h2>Email and SMS that <em>people actually open.</em></h2>
+  </div>
+
+  <!-- EMAIL VISUAL MOCKUPS -->
+  <h3>Email Mockups — Visual References</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0;">
+    <div class="email-mock">
+      <div class="email-header" style="background:linear-gradient(135deg,#7EC8E3,#3A8FB5);">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(255,255,255,0.6);text-transform:uppercase;margin-bottom:8px;">Mothernaked</div>
+        <div style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:white;">"Something is coming. We can't say what yet."</div>
+      </div>
+      <div class="email-body">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:8px;">Email 01 — Tease</div>
+        <p style="font-size:13px;line-height:1.8;color:#333;max-width:100%;margin-bottom:12px;">You'll know it when you see it.</p>
+        <div style="background:var(--hot-pink);color:white;display:inline-block;padding:10px 24px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;">Join the waitlist</div>
+      </div>
+    </div>
+    <div class="email-mock">
+      <div class="email-header" style="background:linear-gradient(135deg,#FFB347,#FF8C69);">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(255,255,255,0.6);text-transform:uppercase;margin-bottom:8px;">Summer Journal — Entry One</div>
+        <div style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:white;">"Sea Fog"</div>
+      </div>
+      <div class="email-body">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--hot-pink);margin-bottom:8px;">Email 03 — Post-launch</div>
+        <p style="font-size:13px;line-height:1.8;color:#333;max-width:100%;margin-bottom:12px;">There's a specific light that happens at 6am on the North Coast. We tried to bottle it.</p>
+        <div style="background:var(--hot-pink);color:white;display:inline-block;padding:10px 24px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;">Shop Sea Fog →</div>
+      </div>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Send</th><th>Timing</th><th>Subject Line / Message</th><th>Goal</th></tr></thead>
+    <tbody>
+      <tr><td>Email 01</td><td>Week -2 (Tease)</td><td>"Something is happening at Mothernaked. We can't say what yet."</td><td>Open rate, intrigue</td></tr>
+      <tr><td>SMS 01</td><td>Week -1</td><td>"Sweet. Chaos. Soon. — Mothernaked"</td><td>Awareness, FOMO seeding</td></tr>
+      <tr><td>Email 02</td><td>Launch Day -1</td><td>"Tomorrow. 8am. You get it first."</td><td>Early access to loyalty list</td></tr>
+      <tr><td>SMS 02</td><td>Launch Day 7:45am</td><td>"Sweet Chaos is live. Shop before it's gone. [link]"</td><td>First-hour revenue</td></tr>
+      <tr><td>Email 03</td><td>Week 1 post-launch</td><td>"Summer Journal, Entry One: Sea Fog" — editorial email on the fragrance</td><td>Product engagement, brand story</td></tr>
+      <tr><td>Email 04</td><td>Week 2</td><td>"Which shade are you? Take the quiz." — links to filter/quiz</td><td>Traffic, personalization data</td></tr>
+      <tr><td>SMS 03</td><td>Week 3 (if kit low)</td><td>"Only 89 Sweet Chaos kits left. [link]"</td><td>Urgency, conversion</td></tr>
+      <tr><td>Email 05</td><td>Week 4</td><td>"Summer Journal, Entry Two: Desert After Dark" — fragrance story</td><td>Sustained engagement</td></tr>
+      <tr><td>Email 06</td><td>Week 6</td><td>"Your Sweet Chaos summer, in photos." — UGC round-up</td><td>Community celebration, loyalty</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Email Tone Standards</h4>
+  <ul class="styled">
+    <li>Never start with "We are excited to announce" — start with a scene or a feeling</li>
+    <li>Subject lines that read like a friend's text, not a brand email</li>
+    <li>Plain text sections mixed with imagery — not every email is a designed template</li>
+    <li>The "Summer Journal" series should be genuinely editorial — people should want to read it even if they don't buy</li>
+  </ul>
+</div>
+
+<!-- S16: COMMUNITY -->
+<div class="section" id="s16">
+  <div class="section-header">
+    <div class="section-eyebrow">16 — Community Building Strategy</div>
+    <h2>The brand that <em>listens back.</em></h2>
+  </div>
+  <p class="lead">The most underused marketing asset Mothernaked has is its existing community. Sweet Chaos is designed to activate them, not just attract new audiences.</p>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-tag">Activation 01</span>
+      <h3>The Sweet Chaos Community Cast Call</h3>
+      <p>Before the campaign launches, Mothernaked posts: "We're casting real customers for our summer campaign. Tell us your chaos in one sentence." 5 are selected and shot as part of the campaign imagery. Their photos appear in campaign materials. Their community becomes Mothernaked's community.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Activation 02</span>
+      <h3>Comment Section as Campaign Channel</h3>
+      <p>The Mothernaked account responds to every comment in the first 48 hours of launch with something specific — not "Thanks! 💗" but actual human responses. "Midnight Bloom is definitely you based on your last post." This behavior is so rare it becomes notable. People screenshot it.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Activation 03</span>
+      <h3>The DM Thank You</h3>
+      <p>For customers who post UGC, the brand sends a personal DM — not automated — saying something specific about their content. Offering a discount code. Asking if they'd like to be featured. This creates a loyalty feedback loop no ad can replicate.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag">Activation 04</span>
+      <h3>Community-Voted Next Shade</h3>
+      <p>Mid-campaign, run a stories vote: "Which Lip Treat shade should we make next?" with 4 options. The winning name is announced, credited to the community. The next drop creates itself. The community feels ownership.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S17: UGC -->
+<div class="section" id="s17">
+  <div class="section-header">
+    <div class="section-eyebrow">17 — UGC System</div>
+    <h2>Turning customers into <em>campaign collaborators.</em></h2>
+  </div>
+  <!-- UGC VISUAL GRID -->
+  <h3>UGC Style Reference — What We're Looking For</h3>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:24px 0;">
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#E8F6FC,#7EC8E3);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,0.3);border:1.5px solid rgba(255,255,255,0.5);"></div>
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:white;text-transform:uppercase;">morning<br>beach bag</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#FFB347,#FF8C69);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;">
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:white;text-transform:uppercase;">lip treat<br>close-up</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#FFF1A8,#FABEA0);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;">
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(100,60,0,0.6);text-transform:uppercase;">villa table<br>morning</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#F9A8C9,#E8295C);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;">
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(255,255,255,0.8);text-transform:uppercase;">night out<br>GRWM</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#1a1a2e,#2d1b4e);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;grid-column:span 2;">
+      <div style="font-family:'Playfair Display',serif;font-size:10px;font-style:italic;color:var(--peach);margin-bottom:2px;">"chaos smells this good"</div>
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(250,190,160,0.4);text-transform:uppercase;">fragrance reveal moment</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(160deg,#E8D5B7,#FAF4ED);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;">
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(100,70,40,0.6);text-transform:uppercase;">kit<br>unboxing</div>
+    </div>
+    <div style="aspect-ratio:1;background:linear-gradient(135deg,#3A8FB5,#7EC8E3);border-radius:2px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:8px;">
+      <div style="font-family:'DM Mono',monospace;font-size:7px;letter-spacing:1px;color:rgba(255,255,255,0.7);text-transform:uppercase;">sea fog<br>morning</div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--text-mid);">UGC style brief to community: phone quality, natural light, product in real context — not on a white surface. We repost realness.</p>
+
+  <div class="two-col">
+    <div>
+      <h3>UGC Activation System</h3>
+      <ul class="styled">
+        <li><strong>Hashtag:</strong> #SweetChaos and #Mothernaked — track both, review daily</li>
+        <li><strong>Packaging insert:</strong> Every order includes a "Share your Sweet Chaos" card with the hashtag and the promise of being featured</li>
+        <li><strong>Stories submit:</strong> "Tag us in your Sweet Chaos moment" pinned to Instagram bio link for campaign duration</li>
+        <li><strong>Weekly UGC round-up:</strong> Every Friday, a stories sequence of the week's best community content with names credited</li>
+        <li><strong>UGC to feed:</strong> The best 2–3 UGC pieces per week elevated to feed posts — properly credited, not just reposted without framing</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Seeding Authentic UGC</h3>
+      <ul class="styled">
+        <li>Send product to 20 loyal customers (non-creators) with no brief — just the product and a "we'd love to see your summer"</li>
+        <li>Identify 5–10 customers who already post about the brand and reward them with early access — create a "Sweet Chaos Inner Circle" with no public announcement</li>
+        <li>Brief micro-creators who already use Mothernaked organically — lowest cost, highest authenticity</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- S18: PARTNERSHIPS -->
+<div class="section" id="s18">
+  <div class="section-header">
+    <div class="section-eyebrow">18 — Partnership Opportunities</div>
+    <h2>The brands that <em>belong next to us.</em></h2>
+  </div>
+  <p class="lead">Partnerships should feel like introductions between friends — two brands whose audiences overlap in values, not just demographics.</p>
+  <table>
+    <thead><tr><th>Partner</th><th>Category</th><th>Collaboration Idea</th><th>Why It Works</th></tr></thead>
+    <tbody>
+      <tr><td><strong>A local Egyptian café / specialty coffee brand</strong></td><td>F&B</td><td>"The Sweet Chaos Coffee" — a limited summer drink co-branded at their locations, featuring a Mothernaked product as gift with purchase</td><td>Physical touchpoint in a daily ritual. Extends campaign into another lifestyle moment.</td></tr>
+      <tr><td><strong>A North Coast boutique hotel or compound</strong></td><td>Hospitality</td><td>Mothernaked welcome kit in rooms. Branded bathroom amenity. Co-branded content around arriving at the North Coast.</td><td>Premium context. Reaches the North Coast audience at exact consumption moment.</td></tr>
+      <tr><td><strong>A local Egyptian fashion label</strong> (Okhtein, Cleo, etc.)</td><td>Fashion</td><td>A limited "Sweet Chaos look" — their summer outfit styled with Mothernaked products. Joint content. Mutual audience introduction.</td><td>Fashion × beauty collaboration is always content-native. Introduces both brands to each other's communities.</td></tr>
+      <tr><td><strong>Anghami / Egyptian music platform</strong></td><td>Music</td><td>"Desert After Dark" playlist — curated and published as official campaign soundtrack. Promoted by both brands.</td><td>The fragrance name makes this partnership conceptually inevitable. Music is a free media channel.</td></tr>
+      <tr><td><strong>A sustainable packaging initiative</strong></td><td>Sustainability</td><td>Campaign packaging made partially from recycled materials. Small card explaining the initiative. Press angle: "clean beauty, clean packaging."</td><td>Aligns with brand's clean/vegan values. Generates earned media. Differentiates from competitors.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- S19: BUDGET -->
+<div class="band" id="s19">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">19 — Budget Framework</div>
+    <h2>Where every <em>pound goes.</em></h2>
+    <p class="lead" style="color:rgba(250,244,237,0.85)">The following is a realistic budget framework assuming a mid-size local brand budget of EGP 800,000–1,200,000 for the full campaign.</p>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Content Production (hero film, photography, supporting assets)</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 150,000–220,000</span><span class="budget-pct">18%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Influencer & Creator Fees</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 200,000–300,000</span><span class="budget-pct">25%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">PR Packages (production + logistics + gifting)</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 80,000–120,000</span><span class="budget-pct">10%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Launch Event (North Coast)</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 165,000–295,000</span><span class="budget-pct">20%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Retail VM & Store Experience</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 60,000–100,000</span><span class="budget-pct">8%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Digital Advertising (Meta, TikTok paid amplification)</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 80,000–130,000</span><span class="budget-pct">10%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">Website Design & Development (campaign pages)</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 30,000–50,000</span><span class="budget-pct">4%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:rgba(255,255,255,0.1)"><span class="budget-label">AR Filter Development</span><span style="display:flex;align-items:center;"><span class="budget-amount">EGP 15,000–25,000</span><span class="budget-pct">2%</span></span></div>
+    <div class="budget-row" style="border-bottom-color:transparent;padding-top:24px;"><span class="budget-label" style="color:var(--cream);font-size:16px;font-weight:600">Total Estimated Campaign Budget</span><span style="display:flex;align-items:center;"><span class="budget-amount" style="color:var(--hot-pink);font-size:18px;">EGP 780,000–1,240,000</span></span></div>
+    <div class="highlight-strip" style="margin-top:40px;">
+      <h3>Budget Philosophy</h3>
+      <p>Over-invest in content production, under-invest in paid media. Great content earns attention. Paid media buys it. The return on a beautiful film is 100x longer than the return on a social ad. The reverse is also true: a mediocre campaign with a huge ad spend is just a mediocre campaign that more people see.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S20: TIMELINE -->
+<div class="band" id="s20">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">20 — Timeline & Gantt-Style Breakdown</div>
+    <h2>Eight weeks of <em>controlled chaos.</em></h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-date">Weeks -6 to -4 | Pre-Production</div>
+        <div class="tl-text">Campaign strategy finalized. Creative brief approved. Photography / film production begins. PR box design finalized. Influencer list confirmed. Creator briefs drafted. Website campaign page in development. Email sequences written. Store VM designed and ordered.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Week -3 | Production Lock</div>
+        <div class="tl-text">Hero film shot and in post-production. All photography assets delivered. PR boxes assembled and photographed. Influencer packages packed. Website campaign page QA completed. Email sequences built. AR filter in development. Final creator list confirmed.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Week -2 | Tease Phase Begins</div>
+        <div class="tl-text">First cryptic Instagram post live. Website transitions to locked collection / waitlist page. Email 01 sent. SMS 01 sent. Tier 1 NDA boxes shipped. Event invites sent out. Store VM installation begins.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Week -1 | Hype Phase</div>
+        <div class="tl-text">Product name reveals (no visuals yet). Fragrance audio drops. Tier 2 creator boxes delivered. Mid-tier influencers begin teasing. AR filter released. "Which shade are you?" challenge seeded. Pre-launch email and SMS sent. Event prep finalizes. Press pitches sent.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Launch Day (Week 0)</div>
+        <div class="tl-text">7:45am: Email + SMS sends. 8:00am: Hero film drops on all platforms simultaneously. 8:00am: Website goes live. 9:00am: Stores open with full VM. 10am–12pm: Macro influencers post coordinated launch content. 11pm: Launch event at North Coast begins.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Weeks 1–2 | Launch Sustain</div>
+        <div class="tl-text">Daily community management. UGC collection and reposting begins. Content ideas 01–08 go live on staggered schedule. Creator content continues rolling out. Email 03 (Summer Journal Entry 1). First media coverage follows up.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Weeks 3–4 | Mid-Campaign</div>
+        <div class="tl-text">Email 04 (Quiz). Meme content live. Bag Spill series with micro-creators. Kit scarcity alert if applicable. Community next-shade vote opens. Sustained paid media amplification of best-performing organic content. Mid-campaign analytics review and optimization.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Weeks 5–8 | Community Phase</div>
+        <div class="tl-text">Email 05 + 06. UGC takes over feed cadence. Community next-shade winner announced. End-of-summer "Sweet Chaos wrap" content. Campaign retrospective analytics. Debrief and learnings document for next drop.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S21: MEASUREMENT -->
+<div class="section" id="s21">
+  <div class="section-header">
+    <div class="section-eyebrow">21 — Measurement Framework</div>
+    <h2>How we know if it <em>actually worked.</em></h2>
+  </div>
+  <p class="lead">Marketing without measurement is just decoration. Every KPI below connects to a business outcome — not just a vanity metric.</p>
+  <table>
+    <thead><tr><th>Metric</th><th>Target</th><th>Why It Matters</th><th>How We Measure</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Campaign Revenue</strong></td><td>+40% vs prior drop</td><td>The only metric that pays salaries</td><td>POS + e-commerce analytics</td></tr>
+      <tr><td><strong>Limited Kit Sell-Through</strong></td><td>100% within 2 weeks</td><td>Validates scarcity strategy</td><td>Website inventory tracker</td></tr>
+      <tr><td><strong>Organic Reach</strong></td><td>15M+ impressions total</td><td>Campaign spread without paid</td><td>Instagram + TikTok analytics</td></tr>
+      <tr><td><strong>Hero Film Views</strong></td><td>500K+ across platforms</td><td>Brand story penetration</td><td>Platform native analytics</td></tr>
+      <tr><td><strong>UGC Volume</strong></td><td>300+ tagged posts</td><td>Community activation quality</td><td>#SweetChaos hashtag tracking</td></tr>
+      <tr><td><strong>Follower Growth</strong></td><td>+5,000 during campaign</td><td>Net new audience acquisition</td><td>Instagram / TikTok analytics</td></tr>
+      <tr><td><strong>Email Open Rate</strong></td><td>&gt;40%</td><td>CRM health and list quality</td><td>Klaviyo</td></tr>
+      <tr><td><strong>Email List Growth</strong></td><td>+1,000 subscribers</td><td>Owned audience expansion</td><td>Klaviyo subscriber count</td></tr>
+      <tr><td><strong>Store Foot Traffic</strong></td><td>+25% launch week</td><td>Retail conversion from campaign</td><td>Door counter + POS data</td></tr>
+      <tr><td><strong>Press Placements</strong></td><td>8+ editorial features</td><td>Earned media and credibility</td><td>Manual tracking + Google Alerts</td></tr>
+      <tr><td><strong>Creator Content Engagement</strong></td><td>&gt;5% avg rate</td><td>Creator quality validation</td><td>Individual post analytics</td></tr>
+      <tr><td><strong>AR Filter Uses</strong></td><td>10,000+ interactions</td><td>Interactive content engagement</td><td>Instagram filter analytics</td></tr>
+    </tbody>
+  </table>
+  <h3>Reporting Cadence</h3>
+  <p>Every Monday: a 1-page performance snapshot covering the prior week's KPIs, top-performing content, creator performance, revenue pacing, and one optimization recommendation. No 40-slide decks. One page. Action-oriented. Before 10am.</p>
+</div>
+
+<!-- S22: SCENARIOS -->
+<div class="section" id="s22">
+  <div class="section-header">
+    <div class="section-eyebrow">22 — Real-Life Scenario Answers</div>
+    <h2>When it doesn't go <em>according to plan.</em></h2>
+  </div>
+
+  <div class="scenario">
+    <div class="scenario-q">Scenario 01</div>
+    <div class="scenario-question">"A launch video gets comments saying 'Mothernaked is trying too hard.' What do you do?"</div>
+    <p>"Trying too hard" usually means one of three things: the content doesn't feel like the brand, the product names or concept feel forced, or the execution quality doesn't match the ambition. I do not delete or hide comments. I do not respond defensively. I spend 30 minutes genuinely reading what people are saying and finding the specific sentence that triggered it.</p>
+    <p>If it's isolated: I let it go. All launch content gets criticism. My job is not to make content that no one criticizes. My job is to make content that converts.</p>
+    <p>If it's a pattern: I acknowledge it — not with a corporate statement, but with something human. The Mothernaked account replies: "Noted. We'll let the products speak for themselves." Then we shift the next content piece to be more grounded. We course-correct quietly and confidently. No panic meeting, no pulled content, no over-explaining.</p>
+  </div>
+
+  <div class="scenario">
+    <div class="scenario-q">Scenario 02</div>
+    <div class="scenario-question">"An influencer posts bad content after receiving PR. What happens next?"</div>
+    <p>If it's low quality: I note it for future briefing decisions, don't pay for that content if it was a paid deliverable, and don't amplify it.</p>
+    <p>If it's off-brand or misrepresents the product: I reach out directly, warmly, in a DM. "Hey, we noticed you mentioned [X ingredient claim] — could we clarify that together?" Most creators respond well to this.</p>
+    <p>If it's actively damaging: I request the content be removed. If they decline, I escalate. Going forward: every creator receives a one-paragraph note about the one or two things we'd need corrected. This prevents 90% of scenarios before they happen.</p>
+  </div>
+
+  <div class="scenario">
+    <div class="scenario-q">Scenario 03</div>
+    <div class="scenario-question">"Engagement is high but sales are weak. How do you analyze and fix it?"</div>
+    <p>High engagement, low sales means people are entertained but not convinced. I investigate four possible causes:</p>
+    <p><strong>1. The funnel is broken:</strong> I test the checkout flow, the website experience, the "shop now" link in bio. Even a slow page load kills conversion. Fix technical friction first.</p>
+    <p><strong>2. The offer isn't clear:</strong> People love the content but don't know what to buy or how much it costs. I add clearer CTA content without losing the brand tone.</p>
+    <p><strong>3. Value perception is off:</strong> The product feels expensive for what people think they know about it. I introduce proof — ingredient transparency, education, evidence.</p>
+    <p><strong>4. The audience is not the buyer:</strong> I run a small paid test targeting existing buyers (lookalike audience) and compare conversion rate. If buyers convert and new audiences don't, the problem is audience quality, not the campaign.</p>
+  </div>
+
+  <div class="scenario">
+    <div class="scenario-q">Scenario 04</div>
+    <div class="scenario-question">"A competitor copies the campaign visuals one week later. What would you do?"</div>
+    <p>Publicly: nothing. Responding to a copycat validates them. Our audience will notice on their own — and they will say so.</p>
+    <p>Internally: I accelerate Phase 2. The visual identity was Phase 1. Phase 2 is the community content phase — the UGC, the real customer moments, the live event coverage — none of which can be copied because it's built on Mothernaked's actual community. A copied aesthetic has no soul. We make our soul the next chapter.</p>
+    <p>Strategically: I use the copy as proof that the original was good. Evidence that the campaign moved culture. Ammunition for the next budget pitch.</p>
+  </div>
+</div>
+
+<!-- S23: ADDITIONAL IDEAS -->
+<div class="band" id="s23">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-eyebrow" style="color:var(--peach)">23 — Additional Ideas</div>
+    <h2>Worth <em>considering.</em></h2>
+
+    <div class="card-grid">
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <span class="card-tag" style="color:var(--peach)">Product Innovation</span>
+        <h3 style="color:var(--cream)">A "Late Night" SKU</h3>
+        <p style="color:rgba(250,244,237,0.65)">The "Midnight Bloom" shade concept suggests a whole nighttime beauty line — after-sun care, overnight lip mask, a nighttime fragrance layering product. Sweet Chaos is the perfect time to test one hero "late night" SKU in limited quantity and measure demand before investing in a full collection. Specifically: an overnight Lip Mask in a Midnight Bloom tint — packaging in the deep campaign palette, sold only as part of the Limited Kit and individually in limited stock. If it sells out in 48 hours (it will), the case for a full Night Edit line is made. Market research disguised as a limited drop. The price point should be slightly higher than the core Lip Treat — this is a treatment, not a daily wear. Packaging should feel different: a small pot, not a tube. The tactile difference matters.</p>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <span class="card-tag" style="color:var(--peach)">Cultural Capital</span>
+        <h3 style="color:var(--cream)">Fund an Egyptian Woman Creator</h3>
+        <p style="color:rgba(250,244,237,0.65)">Mothernaked is positioned as a brand built for women. One of the most powerful brand-building moves available: announce a creative grant for an Egyptian woman artist, photographer, or filmmaker to produce a piece inspired by "Sweet Chaos." Budget: EGP 20,000–30,000. Open application via Instagram — submissions in the form of a 30-second video or a single photograph with the caption: "My Sweet Chaos." The winning entry is produced into a short film or editorial with Mothernaked's support. It is published on both channels. The creator is credited. The campaign has a piece of art in it that no brief could produce. Press angle: "The Egyptian beauty brand that funded a woman artist instead of buying another ad." This story will be pitched to every media target. It is the move that makes people say "Mothernaked is different." It costs less than one macro influencer partnership. It earns more.</p>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1)">
+        <span class="card-tag" style="color:var(--peach)">Retention</span>
+        <h3 style="color:var(--cream)">A Loyalty Program That Doesn't Feel Like Points</h3>
+        <p style="color:rgba(250,244,237,0.65)">Most loyalty programs feel transactional. Mothernaked's should feel like access. Structure: three tiers named after campaign concepts — "First Light" (new buyer, 1–2 purchases), "Sun Milk" (regular, 3–5 purchases), and "Midnight Bloom" (most loyal, 6+ purchases). Rewards that are experiential, not numerical: First Light tier receives early access to new launches by 24 hours. Sun Milk tier receives early access by 48 hours, plus one sample of an upcoming product per quarter sent in a small branded envelope. Midnight Bloom tier receives early access by 72 hours, invitations to intimate events, a personal note from the brand twice a year, the ability to vote on upcoming shade names, and a guaranteed spot in the "Sweet Chaos Inner Circle" community. No points. No percentage off. No expiry mechanics. The psychology is belonging and recognition, not discount. The language is always "because you've been with us" not "because you spent X." This builds LTV through emotional connection — customers in the Midnight Bloom tier will feel they have a relationship with Mothernaked, not a transaction history. Implementation cost: low. The system runs on a segmented email list and a small fulfilment operation for quarterly samples. The ROI on retention is always higher than acquisition.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S24: WHY IT WINS -->
+<div class="section" id="s24">
+  <div class="section-header">
+    <div class="section-eyebrow">24 — Why This Campaign Would Win</div>
+    <h2>The honest case for <em>Sweet Chaos.</em></h2>
+  </div>
+  <p class="lead">I could make a list of reasons this campaign is well-executed. Instead, I want to make the case for why it's true — and truth is the only thing that wins long-term.</p>
+  <blockquote>"Egyptian summer is chaotic and gorgeous and everyone is documenting it. We just needed a brand that had the courage to say so."</blockquote>
+  <div class="two-col">
+    <div>
+      <h3>It Is Culturally Honest</h3>
+      <p>Every element of this campaign — the product names, the visual direction, the event location, the creator choices — is rooted in actual Egyptian life. Not a version of Egyptian life that looks good for a Western audience. The actual experience of being a woman in Egypt in summer 2026. That honesty is rare. It earns trust before it earns a sale.</p>
+      <h3>It Is Emotionally Layered</h3>
+      <p>The campaign operates on three levels simultaneously: the rational (great clean products that work in this climate), the emotional (this brand understands my summer), and the social (being a Mothernaked woman this summer means something). All three have to work for a campaign to create genuine loyalty. Most campaigns get one. Sweet Chaos gets all three.</p>
+      <h3>It Is Systems-Thinking, Not Tactics</h3>
+      <p>This is a full ecosystem — from the first cryptic post to the end-of-summer UGC round-up. Every element is connected. The fragrance names connect to the event concept. The event connects to the creator briefing philosophy. The UGC system connects to the loyalty program. Nothing is isolated. Everything compounds.</p>
+    </div>
+    <div>
+      <h3>It Respects The Brand</h3>
+      <p>Mothernaked is not trying to be a global beauty empire. It is trying to be the most trusted, most loved clean beauty brand for Egyptian women. Every decision in this campaign serves that specific ambition. The campaign is built for who Mothernaked is right now, which is also the best possible foundation for what it will become.</p>
+      <h3>It Has a Life Cycle</h3>
+      <p>Most campaigns are built for a launch moment. Sweet Chaos is built for eight weeks, with the community phase designed to sustain organically beyond even that. The product names become part of the Egyptian beauty conversation. The fragrance concept earns repeat coverage. The creator relationships built this summer become long-term brand assets.</p>
+      <h3>It Could Only Be Mothernaked</h3>
+      <p>The final test of any campaign: could another brand run this? Could a global brand run "Desert After Dark"? Could a competitor make the anti-perfection Egyptian summer campaign? No. This campaign is made of brand-specific DNA. That is the only kind of campaign that builds something irreplaceable.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL COVER -->
+<div class="final-cover">
+  <div class="cover-blob blob-1"></div>
+  <div class="cover-blob blob-2" style="opacity:0.1"></div>
+  <div class="cover-label" style="margin-bottom:24px">End of Submission</div>
+  <div class="final-title">SWEET<span>CHAOS.</span></div>
+  <div style="margin-top:40px;font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:var(--peach);text-align:center;max-width:600px;line-height:1.5;">"You melted. You still won."</div>
+  <div style="margin-top:60px;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:rgba(250,190,160,0.35);text-align:center;text-transform:uppercase;">Mothernaked Summer '26 — Full Campaign Submission<br>Submitted by Rodina Shaker</div>
+</div>
+
+</body>
+</html>
